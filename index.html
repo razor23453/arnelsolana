@@ -1,6 +1,5 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Arnel Solana Photography · Maasin</title><meta name="referrer" content="no-referrer"><style>*{box-sizing:border-box}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="description" content="Wedding, prenup, debut and event photography in Maasin, Southern Leyte. Explore Arnel Solana’s portfolio and request a date."><title>Arnel Solana Photography · Maasin</title>
+<style id="studioSkin" media="not all">*{box-sizing:border-box}
 :root{--gold:#dfc184;--paper:#fcf7ee;--bg:#10100f;--muted:#c5bfb5;--line:#514a3e;--pad:max(5.8vw,(100vw - 1500px)/2);--ser:"Adobe Garamond Pro",Garamond,"Times New Roman",serif;color-scheme:dark}
 body{margin:0;background:var(--bg);color:var(--paper);font:17px/1.45 "Segoe UI",Arial,sans-serif}
 a,button{color:inherit;text-decoration:none;font:inherit;cursor:pointer;background:none;border:none;padding:0}
@@ -428,21 +427,328 @@ dialog:has(.datePop){padding:26px;width:min(96vw,620px)}
  .admin dialog .pair{grid-template-columns:1fr;gap:0}
 }
 @media(max-width:400px){.studioHead>div a{display:none}}
-</style></head>
-<body><div id="app"></div><dialog id="dialog"></dialog><div role="status" id="notice"></div><script src="./photos.js"></script><script type="module">
-const embedded=window.studioImages;
-const $=s=>document.querySelector(s),app=$('#app'),modal=$('#dialog')
-const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;")
-const fmt=(d,opt={month:'short',day:'numeric',year:'numeric'})=>new Date(d+'T12:00:00').toLocaleDateString('en-US',opt)
-const logo=`<a class="logo" href="#home"><img src="${embedded['as.png']}" alt="AS"><span>Arnel Solana<small>Photography</small></span></a>`
-const fb='https://www.facebook.com/profile.php?id=100063778054484',msg='https://m.me/100063778054484'
-const book='<a class="btn" href="#calendar">Request a date <b>↗</b></a>'
-let site
-const snapshot={"galleries":[{"id":1,"title":"Jermie & Mary Jane","category":"Weddings","photos":["photos/wedding.jpg"],"album":"1751353107000608","count":293,"featured":-1,"original":"~ Jermie & Mary Jane ~","facebook":"https://www.facebook.com/media/set/?set=a.1751353107000608&type=3"},{"id":2,"title":"Above the hills","category":"Prenups","photos":["photos/hills.jpg","photos/reflection.jpg","photos/garden.jpg","photos/walk.jpg"],"album":null,"facebook":null},{"id":3,"title":"Teresita at 70","category":"Birthdays","photos":["photos/birthday.jpg"],"album":"1771627948306457","count":120,"featured":-1,"original":"~ Teresita @ 70 ~","facebook":"https://www.facebook.com/media/set/?set=a.1771627948306457&type=3"},{"id":4,"title":"Marco & Queenie","category":"Weddings","photos":["photos/details.jpg"],"album":"1710586937743892","count":248,"featured":-1,"original":"~ Marco & Queenie ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1710586937743892&type=3"},{"id":5,"title":"Isabela at 70","category":"Birthdays","photos":["covers/1751946450274607.jpg"],"album":"1751946450274607","count":138,"featured":-1,"original":"~ Isabela @ 70 ~","facebook":"https://www.facebook.com/media/set/?set=a.1751946450274607&type=3"},{"id":6,"title":"Elson & Glover","category":"Weddings","photos":["covers/1728367552632497.jpg"],"album":"1728367552632497","count":246,"featured":-1,"original":"~ Elson & Glover ~","facebook":"https://www.facebook.com/media/set/?set=a.1728367552632497&type=3"},{"id":7,"title":"Jordan & Jenniemae","category":"Weddings","photos":["covers/1725795612889691.jpg"],"album":"1725795612889691","count":330,"featured":-1,"original":"~ Jordan & Jenniemae ~","facebook":"https://www.facebook.com/media/set/?set=a.1725795612889691&type=3"},{"id":8,"title":"Ahmad and Jaz","category":"Weddings","photos":["covers/1702945448508041.jpg"],"album":"1702945448508041","count":303,"featured":-1,"original":"~ Ahmad and Jaz ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1702945448508041&type=3"},{"id":9,"title":"Marie Ness & Franklin Terre’s House Blessing","category":"Events","photos":["covers/1687729176696335.png"],"album":"1687729176696335","count":154,"featured":-1,"original":"- Marie Ness & Franklin Terre’s House Blessing -","facebook":"https://www.facebook.com/media/set/?set=a.1687729176696335&type=3"},{"id":10,"title":"Vladi & Tria","category":"Weddings","photos":["covers/1687703590032227.jpg"],"album":"1687703590032227","count":330,"featured":-1,"original":"~ Vladi & Tria ~","facebook":"https://www.facebook.com/media/set/?set=a.1687703590032227&type=3"},{"id":11,"title":"Roxy Anco at 40","category":"Birthdays","photos":["covers/1684864460316140.jpg"],"album":"1684864460316140","count":186,"featured":-1,"original":"~ ROXY ANCO @ 40~","facebook":"https://www.facebook.com/media/set/?set=a.1684864460316140&type=3"},{"id":12,"title":"Sionny at 70","category":"Birthdays","photos":["covers/1643531584449428.jpg"],"album":"1643531584449428","count":95,"featured":-1,"original":"~ Sionny @ 70 ~","facebook":"https://www.facebook.com/media/set/?set=a.1643531584449428&type=3"},{"id":13,"title":"Junrel & Jieva","category":"Weddings","photos":["covers/1638589164943670.jpg"],"album":"1638589164943670","count":293,"featured":-1,"original":"~ Junrel & Jieva Wedding ~","facebook":"https://www.facebook.com/media/set/?set=a.1638589164943670&type=3"},{"id":14,"title":"Vince & Candy","category":"Weddings","photos":["covers/1631305785672008.jpg"],"album":"1631305785672008","count":313,"featured":-1,"original":"~ Vince & Candy ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1631305785672008&type=3"},{"id":15,"title":"Jullea at 18","category":"Debuts","photos":["covers/1611549054314348.jpg"],"album":"1611549054314348","count":164,"featured":-1,"original":"~ J U L L E A @ X V I I I ~","facebook":"https://www.facebook.com/media/set/?set=a.1611549054314348&type=3"},{"id":16,"title":"Arleca at 60","category":"Birthdays","photos":["covers/1611557700980150.jpg"],"album":"1611557700980150","count":105,"featured":-1,"original":"~ A R L E C A @ 60 ~","facebook":"https://www.facebook.com/media/set/?set=a.1611557700980150&type=3"},{"id":17,"title":"Danilo & Jennifer","category":"Weddings","photos":["covers/1606017791534141.jpg"],"album":"1606017791534141","count":288,"featured":-1,"original":"~ Danilo & Jennifer ~","facebook":"https://www.facebook.com/media/set/?set=a.1606017791534141&type=3"},{"id":18,"title":"Dennis & Heide","category":"Weddings","photos":["covers/1602729361862984.jpg"],"album":"1602729361862984","count":291,"featured":-1,"original":"~ Dennis & Heide ~","facebook":"https://www.facebook.com/media/set/?set=a.1602729361862984&type=3"},{"id":19,"title":"Ronald & Mae","category":"Weddings","photos":["covers/1601298672006053.jpg"],"album":"1601298672006053","count":252,"featured":-1,"original":"~ Ronald & Mae ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1601298672006053&type=3"},{"id":20,"title":"Jade & Fyve","category":"Weddings","photos":["covers/1598191508983436.jpg"],"album":"1598191508983436","count":219,"featured":-1,"original":"~ Jade & Fyve ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1598191508983436&type=3"},{"id":21,"title":"Sidney & Helen Silver","category":"Weddings","photos":["covers/1573932874742633.jpg"],"album":"1573932874742633","count":261,"featured":-1,"original":"~ Sidney & Helen ~ Silver Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1573932874742633&type=3"},{"id":22,"title":"Ronal & Mae","category":"Weddings","photos":["covers/1567406028728651.jpg"],"album":"1567406028728651","count":298,"featured":-1,"original":"~ Ronal & Mae ~","facebook":"https://www.facebook.com/media/set/?set=a.1567406028728651&type=3"},{"id":23,"title":"Wayne Ryan & Charito","category":"Weddings","photos":["covers/1567383608730893.jpg"],"album":"1567383608730893","count":283,"featured":-1,"original":"~ Wayne Ryan & Charito~","facebook":"https://www.facebook.com/media/set/?set=a.1567383608730893&type=3"},{"id":24,"title":"Liwaya & Ranel Don","category":"Weddings","photos":["covers/1554024660066788.jpg"],"album":"1554024660066788","count":266,"featured":-1,"original":"~ Liwaya & Ranel Don ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1554024660066788&type=3"},{"id":25,"title":"Ziva & Jill at 60","category":"Birthdays","photos":["covers/1550788540390400.jpg"],"album":"1550788540390400","count":186,"featured":-1,"original":"Ziva & Jill @ 60","facebook":"https://www.facebook.com/media/set/?set=a.1550788540390400&type=3"},{"id":26,"title":"Rimar & Joleyna","category":"Weddings","photos":["covers/1546175410851713.jpg"],"album":"1546175410851713","count":316,"featured":-1,"original":"~ Rimar & Joleyna ~","facebook":"https://www.facebook.com/media/set/?set=a.1546175410851713&type=3"},{"id":27,"title":"Bernadette & John","category":"Weddings","photos":["covers/1532107165591871.jpg"],"album":"1532107165591871","count":186,"featured":-1,"original":"~ Bernadette & John ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1532107165591871&type=3"},{"id":28,"title":"Czalriene Joy at 18","category":"Debuts","photos":["covers/1521037333365521.jpg"],"album":"1521037333365521","count":162,"featured":-1,"original":"~ Czalriene Joy @ XVIII ~","facebook":"https://www.facebook.com/media/set/?set=a.1521037333365521&type=3"},{"id":29,"title":"Gervi Marniña 18","category":"Debuts","photos":["covers/1518961623573092.jpg"],"album":"1518961623573092","count":177,"featured":-1,"original":"GERVI MARNIÑA XVIII","facebook":"https://www.facebook.com/media/set/?set=a.1518961623573092&type=3"},{"id":30,"title":"Tiffany Ann 18","category":"Debuts","photos":["covers/1511971617605426.jpg"],"album":"1511971617605426","count":243,"featured":-1,"original":"~ TIFFANY ANN XVIII ~","facebook":"https://www.facebook.com/media/set/?set=a.1511971617605426&type=3"},{"id":31,"title":"Emelio & Ginly","category":"Weddings","photos":["covers/1509952064474048.jpg"],"album":"1509952064474048","count":316,"featured":-1,"original":"~ Emelio & Ginly ~","facebook":"https://www.facebook.com/media/set/?set=a.1509952064474048&type=3"},{"id":32,"title":"Jonelle & Diane","category":"Weddings","photos":["covers/1501449475324307.jpg"],"album":"1501449475324307","count":243,"featured":-1,"original":"~ Jonelle & Diane ~","facebook":"https://www.facebook.com/media/set/?set=a.1501449475324307&type=3"},{"id":33,"title":"CM Sweetheart 2026","category":"Events","photos":["covers/1489288473207074.jpg"],"album":"1489288473207074","count":216,"featured":-1,"original":"CM Sweetheart 2026","facebook":"https://www.facebook.com/media/set/?set=a.1489288473207074&type=3"},{"id":34,"title":"Kent & Vibilyn","category":"Weddings","photos":["covers/1481594583976463.jpg"],"album":"1481594583976463","count":340,"featured":-1,"original":"~ KENT & VIBILYN ~","facebook":"https://www.facebook.com/media/set/?set=a.1481594583976463&type=3"},{"id":35,"title":"BOGO ES Queen of Hearts 2026","category":"Events","photos":["covers/1481557440646844.jpg"],"album":"1481557440646844","count":160,"featured":-1,"original":"~ BOGO ES Queen of Hearts 2026 ~","facebook":"https://www.facebook.com/media/set/?set=a.1481557440646844&type=3"},{"id":36,"title":"Dimple at 18","category":"Debuts","photos":["covers/1471362994999622.jpg"],"album":"1471362994999622","count":144,"featured":-1,"original":"~ Dimple @ 18 ~","facebook":"https://www.facebook.com/media/set/?set=a.1471362994999622&type=3"},{"id":37,"title":"Miguelito & Jennifer","category":"Weddings","photos":["covers/1460830712719517.jpg"],"album":"1460830712719517","count":169,"featured":0,"original":"Miguelito & Jennifer Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1460830712719517&type=3"},{"id":38,"title":"Miguelito & Jennifer","category":"Prenups","photos":["covers/1455398593262729.jpg"],"album":"1455398593262729","count":34,"featured":-1,"original":"~ Miguelito & Jennifer ~","facebook":"https://www.facebook.com/media/set/?set=a.1455398593262729&type=3"},{"id":39,"title":"Ben & Ella","category":"Weddings","photos":["covers/1452574420211813.jpg"],"album":"1452574420211813","count":269,"featured":-1,"original":"~ Ben & Ella ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1452574420211813&type=3"},{"id":40,"title":"Niña at 50","category":"Birthdays","photos":["covers/1448959703906618.jpg"],"album":"1448959703906618","count":172,"featured":10,"original":"~ Niña @ 50 ~","facebook":"https://www.facebook.com/media/set/?set=a.1448959703906618&type=3"},{"id":41,"title":"Lorna at 80","category":"Birthdays","photos":["covers/1440242324778356.jpg"],"album":"1440242324778356","count":61,"featured":-1,"original":"~ LORNA @ 80 ~","facebook":"https://www.facebook.com/media/set/?set=a.1440242324778356&type=3"},{"id":42,"title":"Karen at 50","category":"Birthdays","photos":["covers/1436703915132197.jpg"],"album":"1436703915132197","count":161,"featured":-1,"original":"~KAREN @ Fifty ~","facebook":"https://www.facebook.com/media/set/?set=a.1436703915132197&type=3"},{"id":43,"title":"Rhuda Debut Photos","category":"Debuts","photos":["covers/1432835788852343.jpg"],"album":"1432835788852343","count":190,"featured":3,"original":"~ RHUDA ~ Debut Photos","facebook":"https://www.facebook.com/media/set/?set=a.1432835788852343&type=3"},{"id":44,"title":"Anna Rafaella at 18","category":"Debuts","photos":["covers/1426595892809666.jpg"],"album":"1426595892809666","count":183,"featured":-1,"original":"~ Anna Rafaella ~ @ 18","facebook":"https://www.facebook.com/media/set/?set=a.1426595892809666&type=3"},{"id":45,"title":"Gwen at 18","category":"Debuts","photos":["covers/1420632060072716.jpg"],"album":"1420632060072716","count":190,"featured":-1,"original":"~ Gwen @ 18 ~","facebook":"https://www.facebook.com/media/set/?set=a.1420632060072716&type=3"},{"id":46,"title":"Bryan & Angelica","category":"Weddings","photos":["covers/1415671517235437.jpg"],"album":"1415671517235437","count":227,"featured":2,"original":"~Bryan & Angelica~ Wedding Photo","facebook":"https://www.facebook.com/media/set/?set=a.1415671517235437&type=3"},{"id":47,"title":"Felmar & May","category":"Weddings","photos":["covers/1409926057809983.jpg"],"album":"1409926057809983","count":224,"featured":-1,"original":"~Felmar & May ~ Wedding Photos","facebook":"https://www.facebook.com/media/set/?set=a.1409926057809983&type=3"},{"id":48,"title":"Sally at 60","category":"Birthdays","photos":["covers/1393238259478763.jpg"],"album":"1393238259478763","count":183,"featured":-1,"original":"~ SALLY @ SiXTY ~","facebook":"https://www.facebook.com/media/set/?set=a.1393238259478763&type=3"},{"id":49,"title":"Kala at 18","category":"Debuts","photos":["covers/1391231949679394.jpg"],"album":"1391231949679394","count":212,"featured":-1,"original":"~ K A L A ~ @ Eighteen","facebook":"https://www.facebook.com/media/set/?set=a.1391231949679394&type=3"},{"id":50,"title":"Aljon & Laiza Mae","category":"Weddings","photos":["covers/1382175043918418.jpg"],"album":"1382175043918418","count":284,"featured":-1,"original":"~Aljon & Laiza Mae ~","facebook":"https://www.facebook.com/media/set/?set=a.1382175043918418&type=3"},{"id":51,"title":"Jhude & Niza","category":"Weddings","photos":["covers/1352802266855696.jpg"],"album":"1352802266855696","count":310,"featured":-1,"original":"~ JHUDE & NIZA ~","facebook":"https://www.facebook.com/media/set/?set=a.1352802266855696&type=3"},{"id":52,"title":"Kenneth & Dahlia","category":"Weddings","photos":["covers/1351691513633438.jpg"],"album":"1351691513633438","count":265,"featured":-1,"original":"~Kenneth & Dahlia ~","facebook":"https://www.facebook.com/media/set/?set=a.1351691513633438&type=3"},{"id":53,"title":"Neptali & Yvett","category":"Weddings","photos":["covers/1349079600561296.jpg"],"album":"1349079600561296","count":423,"featured":-1,"original":"Neptali & Yvett Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1349079600561296&type=3"},{"id":54,"title":"Neptali & Yvett","category":"Weddings","photos":["covers/1349077657228157.jpg"],"album":"1349077657228157","count":145,"featured":-1,"original":"Neptali $ Yvett Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1349077657228157&type=3"},{"id":55,"title":"Neptali & Yvett","category":"Weddings","photos":["covers/1349057267230196.jpg"],"album":"1349057267230196","count":353,"featured":-1,"original":"Neptali $ Yvett Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1349057267230196&type=3"},{"id":56,"title":"Joecelyn at 60","category":"Birthdays","photos":["covers/1262577022544888.jpg"],"album":"1262577022544888","count":293,"featured":-1,"original":"~ Joecelyn @ 60 ~","facebook":"https://www.facebook.com/media/set/?set=a.1262577022544888&type=3"},{"id":57,"title":"Justin & Sansen","category":"Weddings","photos":["covers/1256882416447682.jpg"],"album":"1256882416447682","count":303,"featured":-1,"original":"~ J u s t i n & S a n s e n ~ Wedding Photos","facebook":"https://www.facebook.com/media/set/?set=a.1256882416447682&type=3"},{"id":58,"title":"Joel & Neriza","category":"Weddings","photos":["covers/1249399880529269.jpg"],"album":"1249399880529269","count":275,"featured":5,"original":"~ J o e l & N e r i z a ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1249399880529269&type=3"},{"id":59,"title":"Jad & Jolina","category":"Weddings","photos":["covers/1245468260922431.jpg"],"album":"1245468260922431","count":385,"featured":-1,"original":"~ JAD & JOliNA ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1245468260922431&type=3"},{"id":60,"title":"Alex & Myr","category":"Weddings","photos":["covers/1233893915413199.jpg"],"album":"1233893915413199","count":259,"featured":-1,"original":"~ Alex & Myr ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1233893915413199&type=3"},{"id":61,"title":"Lee Vincent & Mary Ann","category":"Weddings","photos":["covers/1224020523067205.jpg"],"album":"1224020523067205","count":280,"featured":-1,"original":"Lee Vincent & Mary Ann Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1224020523067205&type=3"},{"id":62,"title":"Benjie & Rachelle","category":"Weddings","photos":["covers/1208813674587890.jpg"],"album":"1208813674587890","count":329,"featured":6,"original":"Benjie & Rachelle the Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1208813674587890&type=3"},{"id":63,"title":"Matt & Rhona","category":"Weddings","photos":["covers/1205260448276546.jpg"],"album":"1205260448276546","count":211,"featured":-1,"original":"~ M A T T & R H O N A ~ The wedding","facebook":"https://www.facebook.com/media/set/?set=a.1205260448276546&type=3"},{"id":64,"title":"Jimboy & Mafet","category":"Weddings","photos":["covers/1192300269572564.jpg"],"album":"1192300269572564","count":135,"featured":-1,"original":"~ Jimboy & Mafet ~ Wedding Photos","facebook":"https://www.facebook.com/media/set/?set=a.1192300269572564&type=3"},{"id":65,"title":"Johnson & Jovelyn","category":"Weddings","photos":["covers/1189000153235909.jpg"],"album":"1189000153235909","count":170,"featured":-1,"original":"Johnson & Jovelyn Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1189000153235909&type=3"},{"id":66,"title":"Little CM Sweethearts 2025","category":"Events","photos":["covers/1175746017894656.jpg"],"album":"1175746017894656","count":235,"featured":-1,"original":"Little CM Sweethearts 2025","facebook":"https://www.facebook.com/media/set/?set=a.1175746017894656&type=3"},{"id":67,"title":"Myrna at 60","category":"Birthdays","photos":["covers/1163146389154619.jpg"],"album":"1163146389154619","count":117,"featured":-1,"original":"Myrna @ 60","facebook":"https://www.facebook.com/media/set/?set=a.1163146389154619&type=3"},{"id":68,"title":"Nicole at 18","category":"Debuts","photos":["covers/1151154800353778.jpg"],"album":"1151154800353778","count":96,"featured":-1,"original":"Nicole @ 18","facebook":"https://www.facebook.com/media/set/?set=a.1151154800353778&type=3"},{"id":69,"title":"Donah Mae at 18","category":"Debuts","photos":["covers/1140723241396934.jpg"],"album":"1140723241396934","count":157,"featured":1,"original":"Donah Mae @ 18","facebook":"https://www.facebook.com/media/set/?set=a.1140723241396934&type=3"},{"id":70,"title":"Derwin & Juna","category":"Weddings","photos":["covers/1140706264731965.jpg"],"album":"1140706264731965","count":190,"featured":-1,"original":"~ Derwin & Juna Wedding ~","facebook":"https://www.facebook.com/media/set/?set=a.1140706264731965&type=3"},{"id":71,"title":"Consuelo Cuyos-Aseniero at 40","category":"Birthdays","photos":["covers/1132997798836145.jpg"],"album":"1132997798836145","count":109,"featured":-1,"original":"Consuelo Cuyos-Aseniero @ 40","facebook":"https://www.facebook.com/media/set/?set=a.1132997798836145&type=3"},{"id":72,"title":"Arkki & Lynn","category":"Weddings","photos":["covers/1132987802170478.jpg"],"album":"1132987802170478","count":55,"featured":-1,"original":"~ Arkki & Lynn ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1132987802170478&type=3"},{"id":73,"title":"Cristina at 60","category":"Birthdays","photos":["covers/1126482412821017.jpg"],"album":"1126482412821017","count":74,"featured":-1,"original":"Cristina @ 60","facebook":"https://www.facebook.com/media/set/?set=a.1126482412821017&type=3"},{"id":74,"title":"Dalordz & Ivy","category":"Weddings","photos":["covers/1113373484131910.jpg"],"album":"1113373484131910","count":198,"featured":-1,"original":"Dalordz & Ivy Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1113373484131910&type=3"},{"id":75,"title":"Jhairlyn at 7","category":"Birthdays","photos":["covers/1103574688445123.jpg"],"album":"1103574688445123","count":125,"featured":-1,"original":"~ Jhairlyn @ 7 ~","facebook":"https://www.facebook.com/media/set/?set=a.1103574688445123&type=3"},{"id":76,"title":"Edang at 56","category":"Birthdays","photos":["covers/1077117157757543.jpg"],"album":"1077117157757543","count":125,"featured":-1,"original":"~ EDANG @ 56 ~","facebook":"https://www.facebook.com/media/set/?set=a.1077117157757543&type=3"},{"id":77,"title":"Jhillian Vyne Rose at 18","category":"Debuts","photos":["covers/1065020332300559.jpg"],"album":"1065020332300559","count":176,"featured":8,"original":"Jhillian Vyne Rose @ 18","facebook":"https://www.facebook.com/media/set/?set=a.1065020332300559&type=3"},{"id":78,"title":"Psyforth Iosef at 7","category":"Birthdays","photos":["covers/1055998936536032.jpg"],"album":"1055998936536032","count":119,"featured":-1,"original":"~ PSYFORTH IOSEF ~ @ 7","facebook":"https://www.facebook.com/media/set/?set=a.1055998936536032&type=3"},{"id":79,"title":"Emiliana Rocks at 60","category":"Birthdays","photos":["covers/1045019664300626.jpg"],"album":"1045019664300626","count":108,"featured":-1,"original":"Emiliana Rocks @ 60","facebook":"https://www.facebook.com/media/set/?set=a.1045019664300626&type=3"},{"id":80,"title":"John and Michelle","category":"Weddings","photos":["covers/1038346324967960.jpg"],"album":"1038346324967960","count":199,"featured":-1,"original":"~ John and Michelle ~ Wedding Photo Teaser","facebook":"https://www.facebook.com/media/set/?set=a.1038346324967960&type=3"},{"id":81,"title":"Jason & Mae Niña","category":"Weddings","photos":["covers/1031782102291049.jpg"],"album":"1031782102291049","count":223,"featured":-1,"original":"Jason ♥️ Mae Niña","facebook":"https://www.facebook.com/media/set/?set=a.1031782102291049&type=3"},{"id":82,"title":"Jason & Mae Niña","category":"Prenups","photos":["covers/1025731489562777.jpg"],"album":"1025731489562777","count":76,"featured":-1,"original":"~ Jason & Mae Niña ~","facebook":"https://www.facebook.com/media/set/?set=a.1025731489562777&type=3"},{"id":83,"title":"Stanley Turns 1","category":"Birthdays","photos":["covers/1022964629839463.jpg"],"album":"1022964629839463","count":107,"featured":-1,"original":"~STANLEY TURNS 1~","facebook":"https://www.facebook.com/media/set/?set=a.1022964629839463&type=3"},{"id":84,"title":"Jestoni & Leizel","category":"Weddings","photos":["covers/1022954113173848.jpg"],"album":"1022954113173848","count":250,"featured":-1,"original":"~Jestoni & Leizel~","facebook":"https://www.facebook.com/media/set/?set=a.1022954113173848&type=3"},{"id":85,"title":"Gilbert & Irish","category":"Couples","photos":["covers/1010176894451570.jpg"],"album":"1010176894451570","count":130,"featured":-1,"original":"~ Gilbert & Irish ~","facebook":"https://www.facebook.com/media/set/?set=a.1010176894451570&type=3"},{"id":86,"title":"3rd Nacional Nikko Mercado CUP","category":"Sports","photos":["covers/1003159838486609.jpg"],"album":"1003159838486609","count":414,"featured":-1,"original":"3rd Nacional Nikko Mercado CUP","facebook":"https://www.facebook.com/media/set/?set=a.1003159838486609&type=3"},{"id":87,"title":"Gilben & Adeth","category":"Weddings","photos":["covers/985776106891649.jpg"],"album":"985776106891649","count":127,"featured":-1,"original":"~ Gilben & Adeth ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.985776106891649&type=3"},{"id":88,"title":"Joy at 50","category":"Birthdays","photos":["covers/984729040329689.jpg"],"album":"984729040329689","count":217,"featured":-1,"original":"~ JOY @ Fifthy ~","facebook":"https://www.facebook.com/media/set/?set=a.984729040329689&type=3"},{"id":89,"title":"Hiraya Amari Turns ONE","category":"Birthdays","photos":["covers/976808887788371.jpg"],"album":"976808887788371","count":262,"featured":-1,"original":"HIRAYA AMARI Turns ONE","facebook":"https://www.facebook.com/media/set/?set=a.976808887788371&type=3"},{"id":90,"title":"Janice & Rodi Lyno","category":"Weddings","photos":["covers/969930291809564.jpg"],"album":"969930291809564","count":221,"featured":-1,"original":"- Janice & Rodi Lyno -","facebook":"https://www.facebook.com/media/set/?set=a.969930291809564&type=3"},{"id":91,"title":"Gylianne at 18","category":"Debuts","photos":["covers/968921175243809.jpg"],"album":"968921175243809","count":226,"featured":-1,"original":"~ G y l i a n n e X V I I I ~","facebook":"https://www.facebook.com/media/set/?set=a.968921175243809&type=3"},{"id":92,"title":"Melvin & Luzvel","category":"Weddings","photos":["covers/963689235767003.jpg"],"album":"963689235767003","count":226,"featured":-1,"original":"~ Melvin & Luzvel ~","facebook":"https://www.facebook.com/media/set/?set=a.963689235767003&type=3"},{"id":93,"title":"John & Anne","category":"Weddings","photos":["covers/959471562855437.jpg"],"album":"959471562855437","count":237,"featured":-1,"original":"John & Anne Wedding","facebook":"https://www.facebook.com/media/set/?set=a.959471562855437&type=3"},{"id":94,"title":"Miss Teen Abgao 2024","category":"Events","photos":["covers/932843155518278.jpg"],"album":"932843155518278","count":193,"featured":7,"original":"Miss Teen Abgao 2024","facebook":"https://www.facebook.com/media/set/?set=a.932843155518278&type=3"},{"id":95,"title":"Ramir & Linze Joy","category":"Weddings","photos":["covers/925830839552843.jpg"],"album":"925830839552843","count":158,"featured":4,"original":"~ Ramir & Linze Joy ~","facebook":"https://www.facebook.com/media/set/?set=a.925830839552843&type=3"},{"id":96,"title":"Meling at 85","category":"Birthdays","photos":["covers/920020396800554.jpg"],"album":"920020396800554","count":122,"featured":-1,"original":"~ MELING @ 85 ~","facebook":"https://www.facebook.com/media/set/?set=a.920020396800554&type=3"},{"id":97,"title":"Renato & Ivy","category":"Weddings","photos":["covers/905975574871703.jpg"],"album":"905975574871703","count":194,"featured":-1,"original":"~ RENATO & IVY ~ WEDDING","facebook":"https://www.facebook.com/media/set/?set=a.905975574871703&type=3"},{"id":98,"title":"Untitled album · Rings","category":"Couples","photos":["covers/904970181638909.jpg"],"album":"904970181638909","count":174,"featured":-1,"original":"Untitled album","facebook":"https://www.facebook.com/media/set/?set=a.904970181638909&type=3"},{"id":99,"title":"Aerielle at 3","category":"Birthdays","photos":["covers/900186092117318.jpg"],"album":"900186092117318","count":148,"featured":-1,"original":"AERIELLE @ 3","facebook":"https://www.facebook.com/media/set/?set=a.900186092117318&type=3"},{"id":100,"title":"Darrel & Sherlyn","category":"Weddings","photos":["covers/899378848864709.jpg"],"album":"899378848864709","count":227,"featured":-1,"original":"Darrel & Sherlyn Wedding","facebook":"https://www.facebook.com/media/set/?set=a.899378848864709&type=3"},{"id":101,"title":"Conception at 60","category":"Birthdays","photos":["covers/898177398984854.jpg"],"album":"898177398984854","count":147,"featured":-1,"original":"Conception @ 60","facebook":"https://www.facebook.com/media/set/?set=a.898177398984854&type=3"},{"id":102,"title":"Bato I Prince & Princess of Hearts 2024","category":"Events","photos":["covers/889282889874305.jpg"],"album":"889282889874305","count":154,"featured":-1,"original":"BATO I Prince & Princess of Hearts 2024","facebook":"https://www.facebook.com/media/set/?set=a.889282889874305&type=3"},{"id":103,"title":"Lydia","category":"Birthdays","photos":["covers/884507363685191.jpg"],"album":"884507363685191","count":119,"featured":-1,"original":"~ L Y D i A ~","facebook":"https://www.facebook.com/media/set/?set=a.884507363685191&type=3"},{"id":104,"title":"Ronie & Gina","category":"Weddings","photos":["covers/864702335665694.jpg"],"album":"864702335665694","count":141,"featured":-1,"original":"~ R O N i E & G i N A ~","facebook":"https://www.facebook.com/media/set/?set=a.864702335665694&type=3"},{"id":105,"title":"Eindrea at XVII","category":"Birthdays","photos":["covers/854448003357794.jpg"],"album":"854448003357794","count":163,"featured":-1,"original":"~EiNDREA~ @ XVII","facebook":"https://www.facebook.com/media/set/?set=a.854448003357794&type=3"},{"id":106,"title":"Lloyd & Shara","category":"Weddings","photos":["covers/853781483424446.jpg"],"album":"853781483424446","count":273,"featured":-1,"original":"~ Lloyd & Shara ~ The Wedding","facebook":"https://www.facebook.com/media/set/?set=a.853781483424446&type=3"},{"id":107,"title":"Jurdy Bryle at 2","category":"Birthdays","photos":["covers/851907780278483.jpg"],"album":"851907780278483","count":158,"featured":-1,"original":"~Jurdy Bryle @ 2 ~","facebook":"https://www.facebook.com/media/set/?set=a.851907780278483&type=3"},{"id":108,"title":"Jayson & Robeylyn","category":"Weddings","photos":["covers/848698003932794.jpg"],"album":"848698003932794","count":216,"featured":-1,"original":"~ JAYSON & ROBEYLYN ~","facebook":"https://www.facebook.com/media/set/?set=a.848698003932794&type=3"},{"id":109,"title":"Lanny at 50","category":"Birthdays","photos":["covers/848535170615744.jpg"],"album":"848535170615744","count":157,"featured":-1,"original":"~ LANNY @ 50 ~","facebook":"https://www.facebook.com/media/set/?set=a.848535170615744&type=3"},{"id":110,"title":"Jey & Marife","category":"Couples","photos":["covers/841339984668596.jpg"],"album":"841339984668596","count":152,"featured":-1,"original":"~ JEY & MARiFE ~","facebook":"https://www.facebook.com/media/set/?set=a.841339984668596&type=3"},{"id":111,"title":"Angelo & Leslie","category":"Couples","photos":["covers/830229725779622.jpg"],"album":"830229725779622","count":205,"featured":-1,"original":"~ A N G E L O & L E S L I E ~","facebook":"https://www.facebook.com/media/set/?set=a.830229725779622&type=3"},{"id":112,"title":"Leo & Eleen","category":"Weddings","photos":["covers/825367109599217.jpg"],"album":"825367109599217","count":193,"featured":-1,"original":"~ L E O & E L E E N ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.825367109599217&type=3"},{"id":113,"title":"Aira Turns 18","category":"Debuts","photos":["covers/820719606730634.jpg"],"album":"820719606730634","count":129,"featured":-1,"original":"~ AiRA ~ Turns 18","facebook":"https://www.facebook.com/media/set/?set=a.820719606730634&type=3"},{"id":114,"title":"Samuel & Rica","category":"Weddings","photos":["covers/816446473824614.jpg"],"album":"816446473824614","count":181,"featured":-1,"original":"SAMUEL & RICA Wedding","facebook":"https://www.facebook.com/media/set/?set=a.816446473824614&type=3"},{"id":115,"title":"Erwin & Irene","category":"Weddings","photos":["covers/792645879538007.jpg"],"album":"792645879538007","count":154,"featured":-1,"original":"~ ERWIN & IRENE ~","facebook":"https://www.facebook.com/media/set/?set=a.792645879538007&type=3"},{"id":116,"title":"Julius & Vhinjealeen","category":"Couples","photos":["covers/782441553891773.jpg"],"album":"782441553891773","count":211,"featured":-1,"original":"~ JULIUS & VHINJEALEEN ~","facebook":"https://www.facebook.com/media/set/?set=a.782441553891773&type=3"},{"id":118,"title":"MCS at 100 Years","category":"Events","photos":["covers/754801089989153.jpg"],"album":"754801089989153","count":447,"featured":-1,"original":"MCS @ 100 Years","facebook":"https://www.facebook.com/media/set/?set=a.754801089989153&type=3"},{"id":119,"title":"AJONAY Trail Run Competition","category":"Sports","photos":["covers/750067100462552.jpg"],"album":"750067100462552","count":400,"featured":9,"original":"AJONAY Trail Run Competition","facebook":"https://www.facebook.com/media/set/?set=a.750067100462552&type=3"},{"id":120,"title":"Melvin & Jeanette","category":"Weddings","photos":["covers/716268637175732.jpg"],"album":"716268637175732","count":148,"featured":-1,"original":"Melvin & Jeanette Wedding","facebook":"https://www.facebook.com/media/set/?set=a.716268637175732&type=3"},{"id":121,"title":"Sherwin & Marife","category":"Weddings","photos":["covers/700624735406789.jpg"],"album":"700624735406789","count":94,"featured":-1,"original":"- S H E R W i N & M A R i F E -","facebook":"https://www.facebook.com/media/set/?set=a.700624735406789&type=3"},{"id":122,"title":"Daryl & Ginalyn","category":"Weddings","photos":["covers/695277749274821.jpg"],"album":"695277749274821","count":118,"featured":-1,"original":"~ DARYL & GINALYN ~ Weeding Photo Teaser","facebook":"https://www.facebook.com/media/set/?set=a.695277749274821&type=3"},{"id":123,"title":"Dheanes at 18","category":"Debuts","photos":["covers/676405711162025.jpg"],"album":"676405711162025","count":168,"featured":-1,"original":"~ D H E A N E S ~ turns Eighteen","facebook":"https://www.facebook.com/media/set/?set=a.676405711162025&type=3"},{"id":125,"title":"Jonathan & Princess","category":"Weddings","photos":["covers/611447847657812.jpg"],"album":"611447847657812","count":110,"featured":-1,"original":"~ JONATHAN & PRINCESS ~","facebook":"https://www.facebook.com/media/set/?set=a.611447847657812&type=3"},{"id":126,"title":"Nem & Jen","category":"Weddings","photos":["covers/601076392028291.jpg"],"album":"601076392028291","count":119,"featured":-1,"original":"~ NEM & JEN ~","facebook":"https://www.facebook.com/media/set/?set=a.601076392028291&type=3"},{"id":127,"title":"Alexa at 18","category":"Debuts","photos":["covers/559148959554368.jpg"],"album":"559148959554368","count":116,"featured":-1,"original":"ALEXA @ 18","facebook":"https://www.facebook.com/media/set/?set=a.559148959554368&type=3"},{"id":128,"title":"SPED Pajama Night","category":"Events","photos":["covers/557632443039353.jpg"],"album":"557632443039353","count":135,"featured":-1,"original":"SPED Pajama Night","facebook":"https://www.facebook.com/media/set/?set=a.557632443039353&type=3"},{"id":129,"title":"Gamaliela Marie at 18","category":"Debuts","photos":["covers/550722107063720.jpg"],"album":"550722107063720","count":132,"featured":-1,"original":"GAMALIELA MARIE @ 18","facebook":"https://www.facebook.com/media/set/?set=a.550722107063720&type=3"},{"id":130,"title":"Raymond & Sharmaine","category":"Weddings","photos":["covers/497816112354320.jpg"],"album":"497816112354320","count":116,"featured":-1,"original":"~ RAYMOND & SHARMAiNE ~ The Wedding","facebook":"https://www.facebook.com/media/set/?set=a.497816112354320&type=3"},{"id":131,"title":"Davy & Arianne","category":"Weddings","photos":["covers/467164238752841.jpg"],"album":"467164238752841","count":124,"featured":-1,"original":"- D A V Y + A R i A N N E - Wedding","facebook":"https://www.facebook.com/media/set/?set=a.467164238752841&type=3"},{"id":132,"title":"Jergin & Jupiter","category":"Weddings","photos":["covers/466047372197861.jpg"],"album":"466047372197861","count":133,"featured":-1,"original":"JERGIN & JUPITER WEDDING","facebook":"https://www.facebook.com/media/set/?set=a.466047372197861&type=3"},{"id":133,"title":"Yoben & Audrey","category":"Weddings","photos":["covers/3032165177024496.jpg"],"album":"3032165177024496","count":98,"featured":-1,"original":"YOBEN & AUDREY","facebook":"https://www.facebook.com/media/set/?set=a.3032165177024496&type=3"},{"id":134,"title":"ONE Camp ZAQ","category":"Events","photos":["covers/3021260264781654.jpg"],"album":"3021260264781654","count":51,"featured":-1,"original":"ONE CAMP ZAQ","facebook":"https://www.facebook.com/media/set/?set=a.3021260264781654&type=3"},{"id":135,"title":"Noven & Faye","category":"Weddings","photos":["covers/3017708995136781.jpg"],"album":"3017708995136781","count":84,"featured":-1,"original":"~ N O V E N + F A Y E ~","facebook":"https://www.facebook.com/media/set/?set=a.3017708995136781&type=3"},{"id":136,"title":"The Wedding of Bryan & Cherry","category":"Weddings","photos":["covers/3007906736117007.jpg"],"album":"3007906736117007","count":70,"featured":-1,"original":"The Wedding of Bryan & Cherry","facebook":"https://www.facebook.com/media/set/?set=a.3007906736117007&type=3"},{"id":137,"title":"Bryan & Cherry","category":"Prenups","photos":["covers/2999274406980240.jpg"],"album":"2999274406980240","count":28,"featured":-1,"original":"BRYAN & CHERRY","facebook":"https://www.facebook.com/media/set/?set=a.2999274406980240&type=3"},{"id":138,"title":"Rob & Vanz","category":"Weddings","photos":["covers/2984016141839400.jpg"],"album":"2984016141839400","count":87,"featured":-1,"original":"~ ROB & VANZ ~","facebook":"https://www.facebook.com/media/set/?set=a.2984016141839400&type=3"},{"id":139,"title":"Eldy & Glorymae","category":"Weddings","photos":["covers/2956803347894013.jpg"],"album":"2956803347894013","count":124,"featured":-1,"original":"~ E L D Y & G L O R Y M A E ~","facebook":"https://www.facebook.com/media/set/?set=a.2956803347894013&type=3"},{"id":140,"title":"Julius & Desiree","category":"Weddings","photos":["covers/2941137619460586.jpg"],"album":"2941137619460586","count":117,"featured":-1,"original":"~ JULIUS & DESIREE ~","facebook":"https://www.facebook.com/media/set/?set=a.2941137619460586&type=3"},{"id":141,"title":"Jason & Collene","category":"Prenups","photos":["covers/2938406419733706.jpg"],"album":"2938406419733706","count":21,"featured":11,"original":"~ J A S O N & C O L L E N E ~ Prenup Teaser Photos","facebook":"https://www.facebook.com/media/set/?set=a.2938406419733706&type=3"},{"id":142,"title":"Melbert & Joan","category":"Weddings","photos":["covers/2925871474320534.jpg"],"album":"2925871474320534","count":112,"featured":-1,"original":"MELBERT & JOAN","facebook":"https://www.facebook.com/media/set/?set=a.2925871474320534&type=3"},{"id":143,"title":"John & Ann","category":"Weddings","photos":["covers/2923303731243975.jpg"],"album":"2923303731243975","count":110,"featured":-1,"original":"John & Ann","facebook":"https://www.facebook.com/media/set/?set=a.2923303731243975&type=3"},{"id":144,"title":"Consolacion at 71","category":"Birthdays","photos":["covers/2904528963121452.jpg"],"album":"2904528963121452","count":87,"featured":-1,"original":"CONSOLACION @ 71","facebook":"https://www.facebook.com/media/set/?set=a.2904528963121452&type=3"},{"id":145,"title":"Leo + Lyn","category":"Weddings","photos":["covers/2893426537565028.jpg"],"album":"2893426537565028","count":117,"featured":-1,"original":"LEO + LYN Wedding","facebook":"https://www.facebook.com/media/set/?set=a.2893426537565028&type=3"},{"id":146,"title":"Michaemjid + Angel","category":"Couples","photos":["covers/2889454987962183.jpg"],"album":"2889454987962183","count":129,"featured":-1,"original":"~ MICHAEMJID + ANGEL ~","facebook":"https://www.facebook.com/media/set/?set=a.2889454987962183&type=3"},{"id":147,"title":"Leo & Lyn","category":"Prenups","photos":["covers/2888439354730413.jpg"],"album":"2888439354730413","count":21,"featured":-1,"original":"~ L E O + L Y N ~","facebook":"https://www.facebook.com/media/set/?set=a.2888439354730413&type=3"},{"id":148,"title":"Joemil & Mariele","category":"Weddings","photos":["covers/2879476822293333.jpg"],"album":"2879476822293333","count":130,"featured":-1,"original":"~J O E M i L & M A R i E L E ~","facebook":"https://www.facebook.com/media/set/?set=a.2879476822293333&type=3"},{"id":149,"title":"Peter + Namie","category":"Couples","photos":["covers/2537521259822226.jpg"],"album":"2537521259822226","count":90,"featured":-1,"original":"Peter + Namie","facebook":"https://www.facebook.com/media/set/?set=a.2537521259822226&type=3"},{"id":150,"title":"Marc & Nemia","category":"Weddings","photos":["covers/2465189907055362.jpg"],"album":"2465189907055362","count":80,"featured":-1,"original":"Marc & Nemia Wedding","facebook":"https://www.facebook.com/media/set/?set=a.2465189907055362&type=3"},{"id":151,"title":"Arnel & Junally","category":"Weddings","photos":["covers/2372133536361000.jpg"],"album":"2372133536361000","count":79,"featured":-1,"original":"ARNEL & JUNALLY The Wedding","facebook":"https://www.facebook.com/media/set/?set=a.2372133536361000&type=3"},{"id":152,"title":"Boyet & Tria","category":"Weddings","photos":["covers/2370483249859362.jpg"],"album":"2370483249859362","count":81,"featured":-1,"original":"~ B O Y E T & T R I A ~","facebook":"https://www.facebook.com/media/set/?set=a.2370483249859362&type=3"},{"id":153,"title":"Erning & Daya Golden","category":"Weddings","photos":["covers/2346007505640270.jpg"],"album":"2346007505640270","count":51,"featured":-1,"original":"Erning & Daya Golden Wedding","facebook":"https://www.facebook.com/media/set/?set=a.2346007505640270&type=3"},{"id":154,"title":"Joel + Rosaly","category":"Weddings","photos":["covers/2332010387039982.jpg"],"album":"2332010387039982","count":41,"featured":-1,"original":"Joel + Rosaly Wedding Teaser","facebook":"https://www.facebook.com/media/set/?set=a.2332010387039982&type=3"},{"id":155,"title":"Barry+Ann","category":"Weddings","photos":["covers/2324895241084830.jpg"],"album":"2324895241084830","count":53,"featured":-1,"original":"~ BARRY+ANN ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.2324895241084830&type=3"},{"id":156,"title":"Barry & Ann","category":"Prenups","photos":["covers/2320685981505756.jpg"],"album":"2320685981505756","count":15,"featured":-1,"original":"~ B A R R Y & A N N ~ Pre Wedding","facebook":"https://www.facebook.com/media/set/?set=a.2320685981505756&type=3"},{"id":157,"title":"Ruhmar & Judeamae","category":"Prenups","photos":["covers/2312958438945177.jpg"],"album":"2312958438945177","count":10,"featured":-1,"original":"~ R U H M A R & J U D E A M A E ~ Prenup teaser 2","facebook":"https://www.facebook.com/media/set/?set=a.2312958438945177&type=3"},{"id":158,"title":"Junjun & Leslie","category":"Weddings","photos":["covers/2303288653245489.jpg"],"album":"2303288653245489","count":79,"featured":-1,"original":"~ J U N J U N & L E S L I E ~","facebook":"https://www.facebook.com/media/set/?set=a.2303288653245489&type=3"},{"id":159,"title":"John Alvin + Apple Joy","category":"Couples","photos":["covers/2296487483925606.jpg"],"album":"2296487483925606","count":25,"featured":-1,"original":"John Alvin + Apple Joy","facebook":"https://www.facebook.com/media/set/?set=a.2296487483925606&type=3"},{"id":160,"title":"Jesh & Paul","category":"Weddings","photos":["covers/2263664673874554.jpg"],"album":"2263664673874554","count":46,"featured":-1,"original":"~ J E S H + P A U L ~","facebook":"https://www.facebook.com/media/set/?set=a.2263664673874554&type=3"},{"id":161,"title":"Dionizy & Cheryl","category":"Couples","photos":["covers/2260940654146956.jpg"],"album":"2260940654146956","count":29,"featured":-1,"original":"~ D i O N i Z Y + C H E R Y L ~","facebook":"https://www.facebook.com/media/set/?set=a.2260940654146956&type=3"},{"id":162,"title":"Rolito & Christine","category":"Weddings","photos":["covers/2222130841361271.jpg"],"album":"2222130841361271","count":55,"featured":-1,"original":"~ R O L I T O + C H R I S T I N E ~","facebook":"https://www.facebook.com/media/set/?set=a.2222130841361271&type=3"},{"id":163,"title":"Christian & Rosalie","category":"Weddings","photos":["covers/2203795909861431.jpg"],"album":"2203795909861431","count":28,"featured":-1,"original":"Christian & Rosalie Wedding","facebook":"https://www.facebook.com/media/set/?set=a.2203795909861431&type=3"},{"id":164,"title":"Country Life Prenup Session of Rienna & Cristan","category":"Prenups","photos":["covers/2176400019267687.jpg"],"album":"2176400019267687","count":21,"featured":12,"original":"Country Life Prenup Session of Rienna & Cristan","facebook":"https://www.facebook.com/media/set/?set=a.2176400019267687&type=3"},{"id":165,"title":"Mark & Veron","category":"Weddings","photos":["covers/2176090205965335.jpg"],"album":"2176090205965335","count":33,"featured":-1,"original":"Mark & Veron Wedding","facebook":"https://www.facebook.com/media/set/?set=a.2176090205965335&type=3"},{"id":166,"title":"Rienna & Crisente","category":"Prenups","photos":["covers/2174995562741466.jpg"],"album":"2174995562741466","count":42,"featured":-1,"original":"~ R I E N N A & C R I S E N T E ~ Prenup Session","facebook":"https://www.facebook.com/media/set/?set=a.2174995562741466&type=3"},{"id":167,"title":"Feliciano & Maerose","category":"Weddings","photos":["covers/2170006569907032.jpg"],"album":"2170006569907032","count":65,"featured":-1,"original":"~ F E L I C I A N O & M A E R O S E ~ Weeding Teaser","facebook":"https://www.facebook.com/media/set/?set=a.2170006569907032&type=3"},{"id":168,"title":"Jerry + Cindy","category":"Couples","photos":["covers/2120931348147888.jpg"],"album":"2120931348147888","count":53,"featured":-1,"original":"Jerry + Cindy","facebook":"https://www.facebook.com/media/set/?set=a.2120931348147888&type=3"},{"id":169,"title":"Jonathan & Bonita 07.16.18","category":"Weddings","photos":["covers/2108302626077427.jpg"],"album":"2108302626077427","count":29,"featured":-1,"original":"Jonathan & Bonita 07.16.18","facebook":"https://www.facebook.com/media/set/?set=a.2108302626077427&type=3"},{"id":170,"title":"Menard + Jhai Prenup 4 days Session","category":"Prenups","photos":["covers/2107455909495432.jpg"],"album":"2107455909495432","count":16,"featured":-1,"original":"Menard + Jhai Prenup 4 days Session","facebook":"https://www.facebook.com/media/set/?set=a.2107455909495432&type=3"},{"id":171,"title":"Menard & Jhai 07.14.18","category":"Couples","photos":["covers/2107447142829642.jpg"],"album":"2107447142829642","count":42,"featured":-1,"original":"Menard & Jhai 07.14.18","facebook":"https://www.facebook.com/media/set/?set=a.2107447142829642&type=3"},{"id":172,"title":"Untitled album · Motorcycle session","category":"Prenups","photos":["covers/2099853816922308.jpg"],"album":"2099853816922308","count":12,"featured":-1,"original":"Untitled album","facebook":"https://www.facebook.com/media/set/?set=a.2099853816922308&type=3"},{"id":173,"title":"Mylyne at 18 part 1","category":"Debuts","photos":["covers/2033459566895067.jpg"],"album":"2033459566895067","count":303,"featured":-1,"original":"Mylyne @ 18 part 1","facebook":"https://www.facebook.com/media/set/?set=a.2033459566895067&type=3"},{"id":174,"title":"Jun & Sally","category":"Weddings","photos":["covers/1834541620120197.jpg"],"album":"1834541620120197","count":17,"featured":-1,"original":"Jun & Sally Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1834541620120197&type=3"},{"id":175,"title":"Lola Arsenia at 81","category":"Birthdays","photos":["covers/1826817850892574.jpg"],"album":"1826817850892574","count":132,"featured":-1,"original":"Lola Arsenia @ 81","facebook":"https://www.facebook.com/media/set/?set=a.1826817850892574&type=3"},{"id":176,"title":"Jun and Sally","category":"Prenups","photos":["covers/1826816664226026.jpg"],"album":"1826816664226026","count":5,"featured":-1,"original":"Jun and Sally","facebook":"https://www.facebook.com/media/set/?set=a.1826816664226026&type=3"},{"id":177,"title":"Blessy at 1","category":"Birthdays","photos":["covers/1826808567560169.jpg"],"album":"1826808567560169","count":10,"featured":-1,"original":"Blessy @ 1","facebook":"https://www.facebook.com/media/set/?set=a.1826808567560169&type=3"},{"id":178,"title":"Ritchard & Jersey Prenuptial photos","category":"Prenups","photos":["covers/1826801254227567.jpg"],"album":"1826801254227567","count":6,"featured":-1,"original":"Ritchard & Jersey Prenuptial photos","facebook":"https://www.facebook.com/media/set/?set=a.1826801254227567&type=3"},{"id":179,"title":"Sean at 18 Bohemian Party","category":"Debuts","photos":["covers/1738670279707332.jpg"],"album":"1738670279707332","count":248,"featured":-1,"original":"Sean @ 18 BOHEMIAN PARTY","facebook":"https://www.facebook.com/media/set/?set=a.1738670279707332&type=3"}],"types":["Wedding","Prenup","Debut","Birthday","Portrait","Special event","Sports","Other"]};
+</style><style>*{box-sizing:border-box}html{background:#10100f;scrollbar-gutter:stable}body{margin:0}body:has(dialog[open]){overflow:hidden}
+:root{--cream:#f4efe5;--g:#dfc18b;--ink:#12120f;--pad:max(5vw,(100vw - 1520px)/2);--s:"Adobe Garamond Pro",Garamond,"Times New Roman",serif}
+.v2{background:var(--ink);color:var(--cream);font:16px/1.55 "Segoe UI",Arial,sans-serif;
+ & :is(a,button){text-decoration:none;background:none;color:inherit;border:none;font:inherit;cursor:pointer;padding:0;transition:color .24s,background .3s,transform .3s}
+ & :is(a,button):hover{color:var(--g)}
+ & :focus-visible{outline:2px solid #c19957;outline-offset:4px}
+ & img{display:block;width:100%;object-fit:cover}
+ & :is(h1,h2,h3,p,figure){margin:0;font-weight:400}
+ & :is(h1,h2,h3){font-family:var(--s);line-height:1;letter-spacing:-.035em;text-wrap:balance}
+ & h1{font-size:clamp(58px,7.8vw,127px)} & h2{font-size:clamp(44px,5vw,86px)} & h3{font-size:clamp(27px,2.35vw,42px)}
+ & :is(.micro,.outline,.fill){font:600 11px/1.4 'Segoe UI',Arial;letter-spacing:.19em;text-transform:uppercase}
+ & .micro{color:var(--g);display:block}
+ & :is(.outline,.fill){display:inline-flex;align-items:center;justify-content:center;gap:24px;border:1px solid #dec499aa;padding:16px 25px}
+ & .fill,& .outline:hover{background:var(--g);color:#15130e}
+ & .fill:hover{background:#fae2b7;color:#181615;transform:translateY(-2px)}
+ & .under{display:inline-flex;align-items:center;gap:28px;border-bottom:1px solid #bc9c68;padding-bottom:6px;font-size:15px}
+ & .bar,& .between,& nav,& .rail,& .switch,& .tags,& .foot{display:flex;align-items:center;justify-content:space-between;gap:24px}
+ & .bar{height:96px;padding:0 var(--pad);position:sticky;top:0;z-index:8;background:#11110f;border-bottom:1px solid #eee2c721;transition:background .35s}
+ & .floating{margin-bottom:-96px;background:linear-gradient(#08090588,transparent)}
+ & .floating.solid{background:#10100ff7}
+ & .brand img{width:82px;height:56px;object-fit:contain}
+ & nav{position:absolute;left:50%;transform:translateX(-50%);gap:3.1vw;font-size:15px}
+ & nav a{white-space:nowrap;position:relative}
+ & nav a:after{content:'';height:1px;background:var(--g);position:absolute;left:0;bottom:-6px;right:0;transform:scaleX(0);transition:.3s}
+ & nav a:hover:after,& nav a.on:after{transform:scaleX(1)}
+ & #menu{display:none}
+ & .hero{height:100svh;min-height:630px;position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;padding:80px var(--pad) 40px;background:#252719}
+ & .scene,& .hero:after{position:absolute;inset:0;width:100%;height:100%;z-index:-2;object-position:62% 46%;opacity:0;transition:opacity 1.1s ease,transform 11s linear;transform:scale(1.015)}
+ & .scene.current{opacity:1;transform:scale(1.075)}
+ & .hero:after{content:'';opacity:1;z-index:-1;background:linear-gradient(90deg,#080904ac,transparent 73%),linear-gradient(0deg,#080804c9,transparent 31%,transparent 75%,#1112)}
+ & .heroCopy{padding-left:3.4vw}
+ & .heroCopy h1{font-size:clamp(94px,10.5vw,180px);line-height:.78;margin:4.5vh 0 5.5vh;color:#fffaf1;letter-spacing:-.05em}
+ & .heroCopy h1 i{display:block;color:#ecd2a1;padding-left:4.3vw}
+ & .heroCopy .micro{color:#ffe6b9}
+ & .rail{position:absolute;bottom:32px;left:var(--pad);right:var(--pad);border-top:1px solid #fff5df50;padding-top:24px}
+ & .rail em{font:italic 23px var(--s)}
+ & .switch{gap:17px;font-variant-numeric:tabular-nums}
+ & .switch button,& .arrows button{font-size:24px;min-width:36px}
+ & .switch .meter{width:92px;height:1px;background:#fff4}
+ & .meter span{display:block;height:1px;background:var(--g);transition:width .5s}
+ & #pause{font:16px Arial}
+ & section.padded,& .padded{padding:clamp(56px,7vw,120px) var(--pad)}
+ & .paper{background:var(--cream);color:#232119;color-scheme:light}
+ & .paper :is(.micro,i,a:hover,button:hover){color:#805c29}
+ & .between{margin-bottom:48px;align-items:end;flex-wrap:wrap}
+ & .between .micro,& .title .micro{margin-bottom:18px}
+ & .triplet{display:grid;grid-template-columns:1fr 1.16fr 1fr;gap:3vw}
+ & .triplet .tile:nth-child(2){margin-top:5vw}
+ & .tile{display:block;text-align:left;width:100%;break-inside:avoid;margin-bottom:40px;overflow-wrap:anywhere}
+ & .tile figure{position:relative;overflow:hidden;background:#51473733}
+ & .tile img{aspect-ratio:1.48;transition:transform .8s cubic-bezier(.2,.6,.23,1)}
+ & .triplet .tile img,& .tile.tall img{aspect-ratio:.84}
+ & .tile:hover img{transform:scale(1.055)}
+ & .tile figure:after{content:'↗';position:absolute;bottom:14px;right:18px;font-size:28px;opacity:0;color:white;text-shadow:0 1px 8px #000;transition:.3s}
+ & .tile:hover figure:after{opacity:1}
+ & .tile h3{margin:20px 0 7px}
+ & .story{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:7vw}
+ & .story>img{height:min(75vh,54vw);object-position:50% 38%}
+ & .story h2{margin:30px 0}
+ & p{line-height:1.7;max-width:52ch;color:#c4c0b5;font-size:clamp(16px,1.25vw,21px)}
+ & .story p{margin-bottom:26px}
+ & .call{text-align:center;background:#1c1b16;border-block:1px solid #dfc18b42}
+ & .call h2{margin:22px auto 36px}
+ & .foot{flex-wrap:wrap;padding:40px var(--pad);font-size:14px;color:#c5bcab}
+ & .foot img{width:65px}
+ & .tags{flex-wrap:wrap;justify-content:start;gap:12px 28px;margin:30px 0}
+ & .tags button{padding-block:7px;border-bottom:1px solid transparent}
+ & .tags .on{border-color:currentColor;color:#855d27}
+ & .wall{columns:3;column-gap:2.5vw}
+ & .wall .tile{display:inline-block;vertical-align:top}
+ & .wall .tile:nth-child(5n+3) img{aspect-ratio:1.08}
+ & .wall .tile h3{font-size:clamp(24px,2.15vw,40px)}
+ & input,& select,& textarea{display:block;border:0;border-bottom:1px solid #ab9f87;width:100%;background:transparent;padding:12px 0;color:inherit;font:18px 'Segoe UI',Arial;border-radius:0}
+ & input[type=search]{max-width:280px}
+ & #grid{padding-top:12px}
+ & #grid:empty:after{content:'No sessions match your search.'}
+ & .film{display:grid;grid-template-columns:1fr 1fr;gap:2vw;margin-top:48px}
+ & .film button:first-child,& .film button:nth-child(4){grid-column:1/-1}
+ & .film img{height:100%;max-height:82vh}
+ & .film button{overflow:hidden}
+ & .film img:hover{transform:scale(1.03);transition:.6s}
+ & dialog{position:fixed;inset:0;width:100%;height:100dvh;max-width:none;max-height:none;background:#10100f;color:var(--cream);border:0;padding:20px max(18px,4vw);margin:0}
+ & dialog[open]{display:grid;grid-template-rows:auto 1fr auto;gap:14px;animation:rise .35s}
+ & dialog img{height:100%;min-height:0;object-fit:contain;touch-action:pan-y}
+ & dialog .between{margin:0;align-items:center}
+ & .arrows{display:flex;gap:28px}
+ & .offers button{display:flex;gap:3vw;align-items:center;width:100%;border-top:1px solid #81755e88;text-align:left;padding:26px 0}
+ & .offers button h3{width:32%}
+ & .offers button b{margin-left:auto;font-size:22px;font-weight:400}
+ & .book{display:grid;grid-template-columns:40% 1fr;min-height:calc(100svh - 96px)}
+ & .book aside{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:end;padding:4vw}
+ & .book aside img,& .book aside:after{position:absolute;inset:0;height:100%;z-index:-2;object-position:65% 50%}
+ & .book aside:after{content:'';background:linear-gradient(transparent 30%,#080804df);z-index:-1}
+ & .book aside h2{margin:20px 0}
+ & .book .paper{padding:clamp(35px,5vw,90px) 7vw}
+ & .book p,& .paper p{color:#625b4e;font-size:16px}
+ & .book aside p{color:#f4ede4}
+ & .book h2{font-size:clamp(42px,4vw,72px)}
+ & .steps{display:flex;gap:14px;margin:0 0 50px}
+ & .steps span{border-top:2px solid #d6cdbb;padding-top:10px;flex:1;color:#766e61;font-size:13px}
+ & .steps .active{border-color:#916e37;color:#624519;font-weight:600}
+ & .book label{display:block;margin:26px 0;font-size:14px}
+ & .paper .fill{background:#22211b;color:#fff6e5;border-color:#22211b}
+ & .paper .fill:hover{background:#594427;color:white}
+ & .book .between{margin:32px 0 18px;align-items:center}
+ & .days{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;gap:4px}
+ & .days button,& .days span{padding:11px 0}
+ & .days button:disabled{color:#aaa295;text-decoration:line-through;cursor:default}
+ & .days .picked,& .days button:enabled:hover{background:#28241e;color:#fff}
+ & .review{padding:18px;background:#eae2d3;margin-top:24px;overflow-wrap:anywhere}
+ & .review p{white-space:pre-line}
+ & .back{border-bottom:1px solid}
+ & .start{display:flex;align-items:center;justify-content:center;position:fixed;inset:0;background:#10100f;z-index:20;pointer-events:none;animation:intro 1.05s both}
+ & .start img{width:116px;animation:rise .56s both}
+}
+
+.admin .studioHead{height:auto;min-height:94px;flex-wrap:wrap;padding-block:16px}
+.admin .studioHead nav{gap:1.55vw}
+.admin .studioHead nav a{white-space:nowrap}
+.admin .welcome{padding-block:3vw}
+.admin .totals{gap:2.2vw;flex-wrap:wrap}
+.admin .totals a{padding-right:2vw;font-size:15px}
+.admin .totals strong{font-size:clamp(30px,3vw,58px)}
+.admin.night .sheet{background:#1b1a17;--charcoal:#f3ebdb;--muted:#ccc3b2;--gold:#dfc18b;--rule:#4d463a}
+.admin.night .sheet .state{color:var(--gold)}
+.admin.night .sheet :is(.client,.nextShoot):hover{background:#343025}
+.admin.night .dates{color:#222}
+.admin #clientSearch{max-width:460px;margin-bottom:30px;background:transparent;color:inherit}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+@keyframes intro{0%,60%{opacity:1}100%{opacity:0;visibility:hidden}}
+::view-transition-old(root){animation:out .22s both}::view-transition-new(root){animation:rise .43s cubic-bezier(.2,.7,.2,1) both}
+@keyframes out{to{opacity:0}}
+@media(max-width:900px){
+.v2{ & .wall{columns:2} & .triplet{gap:15px} & .bar{height:78px;gap:14px} & .floating{margin-bottom:-78px} & .brand img{width:62px} & .bar .outline{margin-left:auto;padding:11px 13px;font-size:10px;gap:12px} & #menu{display:block;font-size:26px} & nav{display:none;top:100%;background:#10100ffa;width:100%;padding:25px;flex-direction:column} & nav.open{display:flex} & .book{grid-template-columns:1fr} & .book aside{min-height:260px;padding:30px 7vw} & .book aside img{object-position:50% 40%} & .book aside h2{margin:10px 0} & .book aside p{display:none}}
+}
+@media(max-width:650px){
+.v2{ & .hero{align-items:end;padding-bottom:150px;min-height:630px} & .heroCopy{padding:0} & .heroCopy h1{font-size:86px;margin:26px 0 32px} & .scene{object-position:78% 40%} & .hero:after{background:linear-gradient(0deg,#090a08df 5%,#08070260 48%,transparent 75%)} & .rail{bottom:48px;padding-top:8px} & .rail em{display:none} & .switch{width:100%} & .triplet,& .story,& .film{display:block} & .triplet .tile img{aspect-ratio:1.12} & .story>img{height:65vh;margin-bottom:32px} & .wall{columns:1} & .between{gap:18px;margin-bottom:26px} & .offers button{flex-wrap:wrap} & .offers button h3{width:75%} & .offers button p{width:80%} & .film button{margin-bottom:12px;width:100%} & .steps{margin-bottom:32px} & .foot{padding-bottom:68px} & .tags{gap:8px 18px} & .book .paper{padding:32px 5vw 64px} & .book aside{min-height:205px} & .switch .meter{width:54px}}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after,::view-transition-old(root),::view-transition-new(root){animation:none!important;transition:none!important;scroll-behavior:auto!important}.v2 .start{display:none}.v2 .scene.current{transform:none}}
+[hidden]{display:none!important}
+.v2 .scene.hills{object-position:31% 41%}
+.v2 .scene.reflection{object-position:50% 19%}
+.v2 .scene.walk{object-position:50% 40%}
+.v2 .hero:has(.hills.current):after{background:linear-gradient(270deg,#080904ae,transparent 70%),linear-gradient(0deg,#080804bc,transparent 40%)}
+.v2 .hero:has(.hills.current) .heroCopy{margin-left:auto;padding-right:5vw}
+.v2 .heroCopy{transition:opacity .4s}
+.v2 .hero .stage{position:absolute;inset:0;z-index:-2}
+.v2 .stage .scene{z-index:0}
+.v2 .book button:disabled{opacity:.45;cursor:default}
+.v2 #menu,.v2 .arrows button,.v2 .switch button,.v2 #x{min-height:44px;min-width:44px}
+.v2 .film button:only-child{width:min(100%,620px);margin:auto}
+.v2 .film button:only-child img{height:auto}
+.v2 .film button:nth-child(2) img{object-position:33% 50%}
+@media(max-width:760px){
+html{scrollbar-gutter:auto}
+.v2 .bar.floating{margin:0;background:#10100f}
+.v2 .hero{display:flex;flex-direction:column;min-height:0;height:auto;align-items:stretch;padding:0;background:#10100f}
+.v2 .hero:after{display:none}
+.v2 .hero .stage{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:1/1.05;touch-action:pan-y}
+.v2 .stage .scene{object-position:50% 45%;transform:none}
+.v2 .stage .garden{object-position:86% 45%}
+.v2 .stage .hills{object-position:29% 48%}
+.v2 .stage .reflection{object-position:50% 16%}
+.v2 .hero .heroCopy,.v2 .hero:has(.hills.current) .heroCopy{padding:28px var(--pad) 22px;margin:0}
+.v2 .heroCopy h1{font-size:clamp(42px,13.6vw,84px);margin:15px 0 20px;line-height:1}
+.v2 .heroCopy h1 i{display:inline;padding-left:0}
+.v2 .micro{font-size:10px;letter-spacing:.135em}
+.v2 .hero .rail{position:static;margin:0 var(--pad);padding:8px 0 18px;gap:0}
+.v2 .rail a{display:none}
+.v2 .rail .switch{width:100%;gap:6px}
+.v2 .rail .meter{width:18vw}
+.v2 .brand img{width:56px;height:42px}
+.v2 .bar{height:70px;gap:10px}
+.v2 .bar .outline{min-height:44px}
+.v2 .film button img{height:auto;max-height:none}
+.v2 .day,.v2 .days button{min-height:44px}
+.v2 .paper .under,.v2 .tags button{min-height:44px}
+.v2 .book aside img{object-position:50% 32%}
+.v2 .book aside:after{background:linear-gradient(#0002,#080804ca)}
+.v2 .book aside h2{font-size:36px}
+.v2 .book .paper h2{font-size:37px}
+.v2 .book .arrows{gap:6px}
+.v2 .book .between{gap:10px}
+.v2 .steps span{font-size:12px}
+.v2 .days{gap:1px;font-size:14px}
+.v2 .padded{padding-block:42px}
+.v2 .wall .tile img,.v2 .triplet .tile img{aspect-ratio:auto;height:auto}
+.v2 .tile h3{margin-top:12px}
+.v2 .triplet .tile:nth-child(2){margin:0 0 34px}
+.v2 .bar nav a{padding:10px 0}
+.v2 .bar nav{gap:3px}
+.admin .studioHead nav{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;text-align:center;font-size:14px}
+.admin .studioHead nav a{min-height:44px}
+.admin .totals{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.admin .totals a:nth-child(even){border:0}
+.admin .studioHead .logo span{font-size:18px}
+.admin .studioHead .logo img{width:36px}
+.admin .studioHead>div{font-size:12px}
+.admin .studio{padding-bottom:45px}
+}
+@media(max-width:360px){.v2 .book .paper h3{font-size:22px}.v2 .book .arrows button{min-width:36px}.v2 .bar .outline{font-size:9px}.v2 .heroCopy .micro{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.v2 .start{visibility:hidden}}
+
+.v2 .heroCopy{transition:translate .75s cubic-bezier(.3,.7,.2,1)}
+@media(min-width:761px){
+ .v2 .hero:has(.hills.current) .heroCopy{margin:0;padding-right:0;translate:46vw 0}
+ .v2 .heroCopy h1{font-size:min(10.5vw,18vh,180px)}
+ .v2 .heroCopy h1 i{padding-left:3vw}
+ .v2 .scene.reflection{object-position:50% 14%}
+ .v2 .hero .stage{overflow:hidden}
+}
+@media(max-width:900px){
+
+
+ .v2 .heroCopy{transition:none}
+ .v2 .bar nav.open{animation:rise .25s ease-out}
+}
+@media(max-width:760px){
+ .v2 .book aside{min-height:172px}
+ .v2 .book .paper{min-height:calc(100svh - 70px)}
+ .v2 .hero .stage{aspect-ratio:1/1.02}
+ .v2 .rail .switch{font-size:14px}
+ .v2 .heroCopy h1{font-size:clamp(44px,14.5vw,82px)}
+ .v2 .stage .garden{object-position:94% 45%}
+ .admin .studioHead>div button{min-height:44px}
+ .admin .studioHead{padding-block:10px}
+ .admin .studioHead nav{gap:0}
+ .admin .dates button{min-width:0}
+ .admin .dates button span{overflow:hidden}
+ .admin .studioHead nav a{font-size:13px}
+ .admin .studioHead>div{gap:8px}
+ .v2 .book .arrows button{font-size:24px}
+ .v2 .tags{gap:4px 16px}
+ .v2 .book .paper input,.v2 .book .paper select,.v2 .book .paper textarea{font-size:16px}
+ .v2 .bar nav.open{overflow:auto;max-height:calc(100svh - 70px)}
+}
+@media(prefers-reduced-motion:reduce){.v2 .bar nav.open{animation:none}}
+@media(max-width:360px){.admin .studioHead .logo span{font-size:15px}.admin .studioHead .logo img{width:32px}}
+@media(max-width:760px){html{scrollbar-width:none}}
+@media(min-width:761px) and (max-aspect-ratio:1/1){.v2 .stage .garden{object-position:93% 50%}}
+@media(min-width:761px){.v2 .scene.walk{object-position:50% 34%}}
+/* Match the print size to the available source resolution. */
+.v2 .triplet{grid-template-columns:minmax(0,1fr) minmax(0,1.45fr) minmax(0,1fr);align-items:center;gap:4vw}
+.v2 .triplet .tile:nth-child(2){margin-top:0}
+.v2 .tile.print{width:fit-content;max-width:100%;justify-self:center}
+.v2 .tile.print figure{width:fit-content;max-width:100%;background:transparent}
+.v2 .tile.print img,.v2 .wall .tile.print img,.v2 .triplet .tile.print img{width:auto;max-width:100%;height:auto;max-height:300px;aspect-ratio:auto;object-fit:contain;transform:none}
+.v2 .tile.print h3{font-size:clamp(23px,1.9vw,32px);line-height:1.12}
+.v2 .tile.print:hover{transform:translateY(-3px)}
+.v2 .wall{columns:260px;column-gap:clamp(18px,2.6vw,46px)}
+.v2 .wall .tile.print{display:block;width:100%}
+.v2 .film button:only-child{width:fit-content;max-width:100%}
+.v2 .film button:only-child img{width:auto;max-width:100%;height:auto;transform:none}
+.v2 dialog img{object-fit:scale-down}
+.admin .studioPhotos{grid-template-columns:repeat(auto-fill,minmax(min(255px,100%),1fr))}
+.admin .studioPhotos img,.admin #pictures img{max-width:100%;width:auto;height:auto;aspect-ratio:auto;max-height:260px;object-fit:contain;transform:none}
+.admin .studioPhotos button:hover img{transform:none}
+@media(min-width:761px){
+ .v2 .triplet .print:first-child{justify-self:end}
+ .v2 .triplet .print:last-child{justify-self:start}
+ .v2 .stage .reflection{
+   left:auto;right:0;width:min(76%,max(84svh,530px));
+   object-fit:cover;object-position:50% 17%;
+   mask-image:linear-gradient(to right,transparent,#0003 10%,#000 37%);
+   transform-origin:right center;transform:scale(1);
+ }
+ .v2 .stage .reflection.current{transform:scale(1.018)}
+}
+@media(max-width:760px){
+ .v2 .triplet{display:block}
+ .v2 .tile.print,.v2 .wall .tile.print{display:block;width:100%;max-width:309px;margin:0 auto 34px}
+ .v2 .tile.print figure{margin:0 auto}
+ .v2 .triplet .tile:nth-child(2){max-width:480px;margin:0 auto 34px}
+ .v2 .triplet .tile:nth-child(2) img{aspect-ratio:auto}
+ .v2 .tile.print h3,.v2 .tile.print .micro{text-align:center}
+ .v2 .wall{columns:1}
+}
+@media(prefers-reduced-motion:reduce){.v2 .tile.print:hover{transform:none}}
+/* Full-size photographs from the original albums */
+.v2 .triplet{grid-template-columns:1fr 1.06fr 1fr;gap:2.4vw;align-items:start}
+.v2 .triplet .tile.large img{aspect-ratio:.87;object-position:50% 45%}
+.v2 .triplet .tile.large:nth-child(2){margin-top:4vw}
+.v2 .triplet .tile.large:last-child img{object-position:61% 50%}
+.v2 .wall{columns:3;column-gap:2.5vw}
+.v2 .wall .tile.large img{aspect-ratio:1.46;object-position:50% 45%}
+.v2 .wall .tile.large:nth-child(3n+1) img{aspect-ratio:1.08}
+.v2 .film.large button:only-child{width:min(100%,1180px)}
+.v2 .film.large button:only-child img{width:100%;max-height:80svh;object-fit:contain}
+@media(max-width:900px){.v2 .wall{columns:2}}
+@media(max-width:760px){
+ .v2 .wall{columns:1}
+ .v2 .triplet .tile.large,.v2 .triplet .tile.large:nth-child(2){margin:0 0 38px;max-width:none}
+ .v2 .triplet .tile.large img{aspect-ratio:1.08}
+ .v2 .wall .tile.large img,.v2 .wall .tile.large:nth-child(3n+1) img{aspect-ratio:auto}
+}
+@media(min-width:761px){
+ .v2 .stage .scene.walk{left:auto;right:0;width:78%;object-position:50% 30%;mask-image:linear-gradient(to right,transparent,#000 34%)}
+}
+@media(min-width:761px) and (max-aspect-ratio:1/1){
+ .v2 .stage .scene.walk{width:72%;object-position:51% 35%;mask-image:linear-gradient(to right,transparent,#000 28%)}
+}
+
+.v2 #notice:not(:empty){position:fixed;z-index:12;bottom:18px;left:50%;width:max-content;max-width:92vw;transform:translateX(-50%);background:#dfc18b;color:#141410;padding:14px 20px}
+.v2 .book [role=alert]{color:#8e341f;margin-top:16px}
+.v2 .book .paper button:disabled{cursor:default}
+.v2 .days button:disabled{opacity:.65}
+.v2 .book .review{overflow-wrap:anywhere}
+.v2 .mobileDemo{display:none}
+.admin .studioHead>div{flex-wrap:wrap}
+.admin .login .error{color:#ffb399}
+.admin .studioHead nav{max-width:100%}
+.v2 .triplet .tile.large img{object-position:center}
+@media(max-width:760px){.admin .studioHead>div{margin-left:auto}}
+</style></head><body class="v2"><div id="app"><p style="padding:5vw">Arnel Solana Photography</p></div><dialog></dialog><div id="notice" role="status"></div>
+<script src="./photos.js?v=2"></script><script type="module">
+const snapshot={"galleries":[{"id":2,"title":"A hillside prenup","category":"Prenups","photos":["photos/walk.jpg","photos/hills.jpg","photos/reflection.jpg","photos/garden.jpg"],"album":null,"facebook":null},{"id":46,"title":"Bryan & Angelica","category":"Weddings","photos":["covers/1415671517235437.jpg"],"album":"1415671517235437","count":227,"featured":2,"original":"~Bryan & Angelica~ Wedding Photo","facebook":"https://www.facebook.com/media/set/?set=a.1415671517235437&type=3"},{"id":69,"title":"Donah Mae at 18","category":"Debuts","photos":["covers/1140723241396934.jpg"],"album":"1140723241396934","count":157,"featured":1,"original":"Donah Mae @ 18","facebook":"https://www.facebook.com/media/set/?set=a.1140723241396934&type=3"},{"id":95,"title":"Ramir & Linze Joy","category":"Weddings","photos":["covers/925830839552843.jpg"],"album":"925830839552843","count":158,"featured":4,"original":"~ Ramir & Linze Joy ~","facebook":"https://www.facebook.com/media/set/?set=a.925830839552843&type=3"},{"id":40,"title":"Niña at 50","category":"Birthdays","photos":["covers/1448959703906618.jpg"],"album":"1448959703906618","count":172,"featured":10,"original":"~ Niña @ 50 ~","facebook":"https://www.facebook.com/media/set/?set=a.1448959703906618&type=3"},{"id":104,"title":"Ronie & Gina","category":"Weddings","photos":["covers/864702335665694.jpg"],"album":"864702335665694","count":141,"featured":-1,"original":"~ R O N i E & G i N A ~","facebook":"https://www.facebook.com/media/set/?set=a.864702335665694&type=3"},{"id":164,"title":"Country Life Prenup Session of Rienna & Cristan","category":"Prenups","photos":["covers/2176400019267687.jpg"],"album":"2176400019267687","count":21,"featured":12,"original":"Country Life Prenup Session of Rienna & Cristan","facebook":"https://www.facebook.com/media/set/?set=a.2176400019267687&type=3"},{"id":37,"title":"Miguelito & Jennifer","category":"Weddings","photos":["covers/1460830712719517.jpg"],"album":"1460830712719517","count":169,"featured":0,"original":"Miguelito & Jennifer Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1460830712719517&type=3"},{"id":56,"title":"Joecelyn at 60","category":"Birthdays","photos":["covers/1262577022544888.jpg"],"album":"1262577022544888","count":293,"featured":-1,"original":"~ Joecelyn @ 60 ~","facebook":"https://www.facebook.com/media/set/?set=a.1262577022544888&type=3"},{"id":43,"title":"Rhuda Debut Photos","category":"Debuts","photos":["covers/1432835788852343.jpg"],"album":"1432835788852343","count":190,"featured":3,"original":"~ RHUDA ~ Debut Photos","facebook":"https://www.facebook.com/media/set/?set=a.1432835788852343&type=3"},{"id":62,"title":"Benjie & Rachelle","category":"Weddings","photos":["covers/1208813674587890.jpg"],"album":"1208813674587890","count":329,"featured":6,"original":"Benjie & Rachelle the Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1208813674587890&type=3"},{"id":141,"title":"Jason & Collene","category":"Prenups","photos":["covers/2938406419733706.jpg"],"album":"2938406419733706","count":21,"featured":11,"original":"~ J A S O N & C O L L E N E ~ Prenup Teaser Photos","facebook":"https://www.facebook.com/media/set/?set=a.2938406419733706&type=3"},{"id":94,"title":"Miss Teen Abgao 2024","category":"Events","photos":["covers/932843155518278.jpg"],"album":"932843155518278","count":193,"featured":7,"original":"Miss Teen Abgao 2024","facebook":"https://www.facebook.com/media/set/?set=a.932843155518278&type=3"},{"id":119,"title":"AJONAY Trail Run Competition","category":"Sports","photos":["covers/750067100462552.jpg"],"album":"750067100462552","count":400,"featured":9,"original":"AJONAY Trail Run Competition","facebook":"https://www.facebook.com/media/set/?set=a.750067100462552&type=3"},{"id":77,"title":"Jhillian Vyne Rose at 18","category":"Debuts","photos":["covers/1065020332300559.jpg"],"album":"1065020332300559","count":176,"featured":8,"original":"Jhillian Vyne Rose @ 18","facebook":"https://www.facebook.com/media/set/?set=a.1065020332300559&type=3"},{"id":80,"title":"John and Michelle","category":"Weddings","photos":["covers/1038346324967960.jpg"],"album":"1038346324967960","count":199,"featured":-1,"original":"~ John and Michelle ~ Wedding Photo Teaser","facebook":"https://www.facebook.com/media/set/?set=a.1038346324967960&type=3"},{"id":38,"title":"Miguelito & Jennifer","category":"Prenups","photos":["covers/1455398593262729.jpg"],"album":"1455398593262729","count":34,"featured":-1,"original":"~ Miguelito & Jennifer ~","facebook":"https://www.facebook.com/media/set/?set=a.1455398593262729&type=3"},{"id":28,"title":"Czalriene Joy at 18","category":"Debuts","photos":["covers/1521037333365521.jpg"],"album":"1521037333365521","count":162,"featured":-1,"original":"~ Czalriene Joy @ XVIII ~","facebook":"https://www.facebook.com/media/set/?set=a.1521037333365521&type=3"},{"id":156,"title":"Barry & Ann","category":"Prenups","photos":["covers/2320685981505756.jpg"],"album":"2320685981505756","count":15,"featured":-1,"original":"~ B A R R Y & A N N ~ Pre Wedding","facebook":"https://www.facebook.com/media/set/?set=a.2320685981505756&type=3"},{"id":97,"title":"Renato & Ivy","category":"Weddings","photos":["covers/905975574871703.jpg"],"album":"905975574871703","count":194,"featured":-1,"original":"~ RENATO & IVY ~ WEDDING","facebook":"https://www.facebook.com/media/set/?set=a.905975574871703&type=3"},{"id":86,"title":"3rd Nacional Nikko Mercado CUP","category":"Sports","photos":["covers/1003159838486609.jpg"],"album":"1003159838486609","count":414,"featured":-1,"original":"3rd Nacional Nikko Mercado CUP","facebook":"https://www.facebook.com/media/set/?set=a.1003159838486609&type=3"},{"id":33,"title":"CM Sweetheart 2026","category":"Events","photos":["covers/1489288473207074.jpg"],"album":"1489288473207074","count":216,"featured":-1,"original":"CM Sweetheart 2026","facebook":"https://www.facebook.com/media/set/?set=a.1489288473207074&type=3"},{"id":139,"title":"Eldy & Glorymae","category":"Weddings","photos":["covers/2956803347894013.jpg"],"album":"2956803347894013","count":124,"featured":-1,"original":"~ E L D Y & G L O R Y M A E ~","facebook":"https://www.facebook.com/media/set/?set=a.2956803347894013&type=3"},{"id":23,"title":"Wayne Ryan & Charito","category":"Weddings","photos":["covers/1567383608730893.jpg"],"album":"1567383608730893","count":283,"featured":-1,"original":"~ Wayne Ryan & Charito~","facebook":"https://www.facebook.com/media/set/?set=a.1567383608730893&type=3"},{"id":58,"title":"Joel & Neriza","category":"Weddings","photos":["covers/1249399880529269.jpg"],"album":"1249399880529269","count":275,"featured":5,"original":"~ J o e l & N e r i z a ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1249399880529269&type=3"},{"id":3,"title":"Teresita at 70","category":"Birthdays","photos":["photos/birthday.jpg"],"album":"1771627948306457","count":120,"featured":-1,"original":"~ Teresita @ 70 ~","facebook":"https://www.facebook.com/media/set/?set=a.1771627948306457&type=3"},{"id":5,"title":"Isabela at 70","category":"Birthdays","photos":["covers/1751946450274607.jpg"],"album":"1751946450274607","count":138,"featured":-1,"original":"~ Isabela @ 70 ~","facebook":"https://www.facebook.com/media/set/?set=a.1751946450274607&type=3"},{"id":1,"title":"Jermie & Mary Jane","category":"Weddings","photos":["photos/wedding.jpg"],"album":"1751353107000608","count":293,"featured":-1,"original":"~ Jermie & Mary Jane ~","facebook":"https://www.facebook.com/media/set/?set=a.1751353107000608&type=3"},{"id":6,"title":"Elson & Glover","category":"Weddings","photos":["covers/1728367552632497.jpg"],"album":"1728367552632497","count":246,"featured":-1,"original":"~ Elson & Glover ~","facebook":"https://www.facebook.com/media/set/?set=a.1728367552632497&type=3"},{"id":7,"title":"Jordan & Jenniemae","category":"Weddings","photos":["covers/1725795612889691.jpg"],"album":"1725795612889691","count":330,"featured":-1,"original":"~ Jordan & Jenniemae ~","facebook":"https://www.facebook.com/media/set/?set=a.1725795612889691&type=3"},{"id":4,"title":"Marco & Queenie","category":"Weddings","photos":["photos/details.jpg"],"album":"1710586937743892","count":248,"featured":-1,"original":"~ Marco & Queenie ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1710586937743892&type=3"},{"id":8,"title":"Ahmad and Jaz","category":"Weddings","photos":["covers/1702945448508041.jpg"],"album":"1702945448508041","count":303,"featured":-1,"original":"~ Ahmad and Jaz ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1702945448508041&type=3"},{"id":9,"title":"Marie Ness & Franklin Terre’s House Blessing","category":"Events","photos":["covers/1687729176696335.png"],"album":"1687729176696335","count":154,"featured":-1,"original":"- Marie Ness & Franklin Terre’s House Blessing -","facebook":"https://www.facebook.com/media/set/?set=a.1687729176696335&type=3"},{"id":10,"title":"Vladi & Tria","category":"Weddings","photos":["covers/1687703590032227.jpg"],"album":"1687703590032227","count":330,"featured":-1,"original":"~ Vladi & Tria ~","facebook":"https://www.facebook.com/media/set/?set=a.1687703590032227&type=3"},{"id":11,"title":"Roxy Anco at 40","category":"Birthdays","photos":["covers/1684864460316140.jpg"],"album":"1684864460316140","count":186,"featured":-1,"original":"~ ROXY ANCO @ 40~","facebook":"https://www.facebook.com/media/set/?set=a.1684864460316140&type=3"},{"id":12,"title":"Sionny at 70","category":"Birthdays","photos":["covers/1643531584449428.jpg"],"album":"1643531584449428","count":95,"featured":-1,"original":"~ Sionny @ 70 ~","facebook":"https://www.facebook.com/media/set/?set=a.1643531584449428&type=3"},{"id":13,"title":"Junrel & Jieva","category":"Weddings","photos":["covers/1638589164943670.jpg"],"album":"1638589164943670","count":293,"featured":-1,"original":"~ Junrel & Jieva Wedding ~","facebook":"https://www.facebook.com/media/set/?set=a.1638589164943670&type=3"},{"id":14,"title":"Vince & Candy","category":"Weddings","photos":["covers/1631305785672008.jpg"],"album":"1631305785672008","count":313,"featured":-1,"original":"~ Vince & Candy ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1631305785672008&type=3"},{"id":15,"title":"Jullea at 18","category":"Debuts","photos":["covers/1611549054314348.jpg"],"album":"1611549054314348","count":164,"featured":-1,"original":"~ J U L L E A @ X V I I I ~","facebook":"https://www.facebook.com/media/set/?set=a.1611549054314348&type=3"},{"id":16,"title":"Arleca at 60","category":"Birthdays","photos":["covers/1611557700980150.jpg"],"album":"1611557700980150","count":105,"featured":-1,"original":"~ A R L E C A @ 60 ~","facebook":"https://www.facebook.com/media/set/?set=a.1611557700980150&type=3"},{"id":17,"title":"Danilo & Jennifer","category":"Weddings","photos":["covers/1606017791534141.jpg"],"album":"1606017791534141","count":288,"featured":-1,"original":"~ Danilo & Jennifer ~","facebook":"https://www.facebook.com/media/set/?set=a.1606017791534141&type=3"},{"id":18,"title":"Dennis & Heide","category":"Weddings","photos":["covers/1602729361862984.jpg"],"album":"1602729361862984","count":291,"featured":-1,"original":"~ Dennis & Heide ~","facebook":"https://www.facebook.com/media/set/?set=a.1602729361862984&type=3"},{"id":19,"title":"Ronald & Mae","category":"Weddings","photos":["covers/1601298672006053.jpg"],"album":"1601298672006053","count":252,"featured":-1,"original":"~ Ronald & Mae ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1601298672006053&type=3"},{"id":20,"title":"Jade & Fyve","category":"Weddings","photos":["covers/1598191508983436.jpg"],"album":"1598191508983436","count":219,"featured":-1,"original":"~ Jade & Fyve ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1598191508983436&type=3"},{"id":21,"title":"Sidney & Helen Silver","category":"Weddings","photos":["covers/1573932874742633.jpg"],"album":"1573932874742633","count":261,"featured":-1,"original":"~ Sidney & Helen ~ Silver Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1573932874742633&type=3"},{"id":22,"title":"Ronal & Mae","category":"Weddings","photos":["covers/1567406028728651.jpg"],"album":"1567406028728651","count":298,"featured":-1,"original":"~ Ronal & Mae ~","facebook":"https://www.facebook.com/media/set/?set=a.1567406028728651&type=3"},{"id":24,"title":"Liwaya & Ranel Don","category":"Weddings","photos":["covers/1554024660066788.jpg"],"album":"1554024660066788","count":266,"featured":-1,"original":"~ Liwaya & Ranel Don ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1554024660066788&type=3"},{"id":25,"title":"Ziva & Jill at 60","category":"Birthdays","photos":["covers/1550788540390400.jpg"],"album":"1550788540390400","count":186,"featured":-1,"original":"Ziva & Jill @ 60","facebook":"https://www.facebook.com/media/set/?set=a.1550788540390400&type=3"},{"id":26,"title":"Rimar & Joleyna","category":"Weddings","photos":["covers/1546175410851713.jpg"],"album":"1546175410851713","count":316,"featured":-1,"original":"~ Rimar & Joleyna ~","facebook":"https://www.facebook.com/media/set/?set=a.1546175410851713&type=3"},{"id":27,"title":"Bernadette & John","category":"Weddings","photos":["covers/1532107165591871.jpg"],"album":"1532107165591871","count":186,"featured":-1,"original":"~ Bernadette & John ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1532107165591871&type=3"},{"id":29,"title":"Gervi Marniña 18","category":"Debuts","photos":["covers/1518961623573092.jpg"],"album":"1518961623573092","count":177,"featured":-1,"original":"GERVI MARNIÑA XVIII","facebook":"https://www.facebook.com/media/set/?set=a.1518961623573092&type=3"},{"id":30,"title":"Tiffany Ann 18","category":"Debuts","photos":["covers/1511971617605426.jpg"],"album":"1511971617605426","count":243,"featured":-1,"original":"~ TIFFANY ANN XVIII ~","facebook":"https://www.facebook.com/media/set/?set=a.1511971617605426&type=3"},{"id":31,"title":"Emelio & Ginly","category":"Weddings","photos":["covers/1509952064474048.jpg"],"album":"1509952064474048","count":316,"featured":-1,"original":"~ Emelio & Ginly ~","facebook":"https://www.facebook.com/media/set/?set=a.1509952064474048&type=3"},{"id":32,"title":"Jonelle & Diane","category":"Weddings","photos":["covers/1501449475324307.jpg"],"album":"1501449475324307","count":243,"featured":-1,"original":"~ Jonelle & Diane ~","facebook":"https://www.facebook.com/media/set/?set=a.1501449475324307&type=3"},{"id":34,"title":"Kent & Vibilyn","category":"Weddings","photos":["covers/1481594583976463.jpg"],"album":"1481594583976463","count":340,"featured":-1,"original":"~ KENT & VIBILYN ~","facebook":"https://www.facebook.com/media/set/?set=a.1481594583976463&type=3"},{"id":35,"title":"BOGO ES Queen of Hearts 2026","category":"Events","photos":["covers/1481557440646844.jpg"],"album":"1481557440646844","count":160,"featured":-1,"original":"~ BOGO ES Queen of Hearts 2026 ~","facebook":"https://www.facebook.com/media/set/?set=a.1481557440646844&type=3"},{"id":36,"title":"Dimple at 18","category":"Debuts","photos":["covers/1471362994999622.jpg"],"album":"1471362994999622","count":144,"featured":-1,"original":"~ Dimple @ 18 ~","facebook":"https://www.facebook.com/media/set/?set=a.1471362994999622&type=3"},{"id":39,"title":"Ben & Ella","category":"Weddings","photos":["covers/1452574420211813.jpg"],"album":"1452574420211813","count":269,"featured":-1,"original":"~ Ben & Ella ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1452574420211813&type=3"},{"id":41,"title":"Lorna at 80","category":"Birthdays","photos":["covers/1440242324778356.jpg"],"album":"1440242324778356","count":61,"featured":-1,"original":"~ LORNA @ 80 ~","facebook":"https://www.facebook.com/media/set/?set=a.1440242324778356&type=3"},{"id":42,"title":"Karen at 50","category":"Birthdays","photos":["covers/1436703915132197.jpg"],"album":"1436703915132197","count":161,"featured":-1,"original":"~KAREN @ Fifty ~","facebook":"https://www.facebook.com/media/set/?set=a.1436703915132197&type=3"},{"id":44,"title":"Anna Rafaella at 18","category":"Debuts","photos":["covers/1426595892809666.jpg"],"album":"1426595892809666","count":183,"featured":-1,"original":"~ Anna Rafaella ~ @ 18","facebook":"https://www.facebook.com/media/set/?set=a.1426595892809666&type=3"},{"id":45,"title":"Gwen at 18","category":"Debuts","photos":["covers/1420632060072716.jpg"],"album":"1420632060072716","count":190,"featured":-1,"original":"~ Gwen @ 18 ~","facebook":"https://www.facebook.com/media/set/?set=a.1420632060072716&type=3"},{"id":47,"title":"Felmar & May","category":"Weddings","photos":["covers/1409926057809983.jpg"],"album":"1409926057809983","count":224,"featured":-1,"original":"~Felmar & May ~ Wedding Photos","facebook":"https://www.facebook.com/media/set/?set=a.1409926057809983&type=3"},{"id":48,"title":"Sally at 60","category":"Birthdays","photos":["covers/1393238259478763.jpg"],"album":"1393238259478763","count":183,"featured":-1,"original":"~ SALLY @ SiXTY ~","facebook":"https://www.facebook.com/media/set/?set=a.1393238259478763&type=3"},{"id":49,"title":"Kala at 18","category":"Debuts","photos":["covers/1391231949679394.jpg"],"album":"1391231949679394","count":212,"featured":-1,"original":"~ K A L A ~ @ Eighteen","facebook":"https://www.facebook.com/media/set/?set=a.1391231949679394&type=3"},{"id":50,"title":"Aljon & Laiza Mae","category":"Weddings","photos":["covers/1382175043918418.jpg"],"album":"1382175043918418","count":284,"featured":-1,"original":"~Aljon & Laiza Mae ~","facebook":"https://www.facebook.com/media/set/?set=a.1382175043918418&type=3"},{"id":51,"title":"Jhude & Niza","category":"Weddings","photos":["covers/1352802266855696.jpg"],"album":"1352802266855696","count":310,"featured":-1,"original":"~ JHUDE & NIZA ~","facebook":"https://www.facebook.com/media/set/?set=a.1352802266855696&type=3"},{"id":52,"title":"Kenneth & Dahlia","category":"Weddings","photos":["covers/1351691513633438.jpg"],"album":"1351691513633438","count":265,"featured":-1,"original":"~Kenneth & Dahlia ~","facebook":"https://www.facebook.com/media/set/?set=a.1351691513633438&type=3"},{"id":53,"title":"Neptali & Yvett","category":"Weddings","photos":["covers/1349079600561296.jpg"],"album":"1349079600561296","count":423,"featured":-1,"original":"Neptali & Yvett Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1349079600561296&type=3"},{"id":54,"title":"Neptali & Yvett","category":"Weddings","photos":["covers/1349077657228157.jpg"],"album":"1349077657228157","count":145,"featured":-1,"original":"Neptali $ Yvett Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1349077657228157&type=3"},{"id":55,"title":"Neptali & Yvett","category":"Weddings","photos":["covers/1349057267230196.jpg"],"album":"1349057267230196","count":353,"featured":-1,"original":"Neptali $ Yvett Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1349057267230196&type=3"},{"id":57,"title":"Justin & Sansen","category":"Weddings","photos":["covers/1256882416447682.jpg"],"album":"1256882416447682","count":303,"featured":-1,"original":"~ J u s t i n & S a n s e n ~ Wedding Photos","facebook":"https://www.facebook.com/media/set/?set=a.1256882416447682&type=3"},{"id":59,"title":"Jad & Jolina","category":"Weddings","photos":["covers/1245468260922431.jpg"],"album":"1245468260922431","count":385,"featured":-1,"original":"~ JAD & JOliNA ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1245468260922431&type=3"},{"id":60,"title":"Alex & Myr","category":"Weddings","photos":["covers/1233893915413199.jpg"],"album":"1233893915413199","count":259,"featured":-1,"original":"~ Alex & Myr ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1233893915413199&type=3"},{"id":61,"title":"Lee Vincent & Mary Ann","category":"Weddings","photos":["covers/1224020523067205.jpg"],"album":"1224020523067205","count":280,"featured":-1,"original":"Lee Vincent & Mary Ann Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1224020523067205&type=3"},{"id":63,"title":"Matt & Rhona","category":"Weddings","photos":["covers/1205260448276546.jpg"],"album":"1205260448276546","count":211,"featured":-1,"original":"~ M A T T & R H O N A ~ The wedding","facebook":"https://www.facebook.com/media/set/?set=a.1205260448276546&type=3"},{"id":64,"title":"Jimboy & Mafet","category":"Weddings","photos":["covers/1192300269572564.jpg"],"album":"1192300269572564","count":135,"featured":-1,"original":"~ Jimboy & Mafet ~ Wedding Photos","facebook":"https://www.facebook.com/media/set/?set=a.1192300269572564&type=3"},{"id":65,"title":"Johnson & Jovelyn","category":"Weddings","photos":["covers/1189000153235909.jpg"],"album":"1189000153235909","count":170,"featured":-1,"original":"Johnson & Jovelyn Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1189000153235909&type=3"},{"id":66,"title":"Little CM Sweethearts 2025","category":"Events","photos":["covers/1175746017894656.jpg"],"album":"1175746017894656","count":235,"featured":-1,"original":"Little CM Sweethearts 2025","facebook":"https://www.facebook.com/media/set/?set=a.1175746017894656&type=3"},{"id":67,"title":"Myrna at 60","category":"Birthdays","photos":["covers/1163146389154619.jpg"],"album":"1163146389154619","count":117,"featured":-1,"original":"Myrna @ 60","facebook":"https://www.facebook.com/media/set/?set=a.1163146389154619&type=3"},{"id":68,"title":"Nicole at 18","category":"Debuts","photos":["covers/1151154800353778.jpg"],"album":"1151154800353778","count":96,"featured":-1,"original":"Nicole @ 18","facebook":"https://www.facebook.com/media/set/?set=a.1151154800353778&type=3"},{"id":70,"title":"Derwin & Juna","category":"Weddings","photos":["covers/1140706264731965.jpg"],"album":"1140706264731965","count":190,"featured":-1,"original":"~ Derwin & Juna Wedding ~","facebook":"https://www.facebook.com/media/set/?set=a.1140706264731965&type=3"},{"id":71,"title":"Consuelo Cuyos-Aseniero at 40","category":"Birthdays","photos":["covers/1132997798836145.jpg"],"album":"1132997798836145","count":109,"featured":-1,"original":"Consuelo Cuyos-Aseniero @ 40","facebook":"https://www.facebook.com/media/set/?set=a.1132997798836145&type=3"},{"id":72,"title":"Arkki & Lynn","category":"Weddings","photos":["covers/1132987802170478.jpg"],"album":"1132987802170478","count":55,"featured":-1,"original":"~ Arkki & Lynn ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1132987802170478&type=3"},{"id":73,"title":"Cristina at 60","category":"Birthdays","photos":["covers/1126482412821017.jpg"],"album":"1126482412821017","count":74,"featured":-1,"original":"Cristina @ 60","facebook":"https://www.facebook.com/media/set/?set=a.1126482412821017&type=3"},{"id":74,"title":"Dalordz & Ivy","category":"Weddings","photos":["covers/1113373484131910.jpg"],"album":"1113373484131910","count":198,"featured":-1,"original":"Dalordz & Ivy Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1113373484131910&type=3"},{"id":75,"title":"Jhairlyn at 7","category":"Birthdays","photos":["covers/1103574688445123.jpg"],"album":"1103574688445123","count":125,"featured":-1,"original":"~ Jhairlyn @ 7 ~","facebook":"https://www.facebook.com/media/set/?set=a.1103574688445123&type=3"},{"id":76,"title":"Edang at 56","category":"Birthdays","photos":["covers/1077117157757543.jpg"],"album":"1077117157757543","count":125,"featured":-1,"original":"~ EDANG @ 56 ~","facebook":"https://www.facebook.com/media/set/?set=a.1077117157757543&type=3"},{"id":78,"title":"Psyforth Iosef at 7","category":"Birthdays","photos":["covers/1055998936536032.jpg"],"album":"1055998936536032","count":119,"featured":-1,"original":"~ PSYFORTH IOSEF ~ @ 7","facebook":"https://www.facebook.com/media/set/?set=a.1055998936536032&type=3"},{"id":79,"title":"Emiliana Rocks at 60","category":"Birthdays","photos":["covers/1045019664300626.jpg"],"album":"1045019664300626","count":108,"featured":-1,"original":"Emiliana Rocks @ 60","facebook":"https://www.facebook.com/media/set/?set=a.1045019664300626&type=3"},{"id":81,"title":"Jason & Mae Niña","category":"Weddings","photos":["covers/1031782102291049.jpg"],"album":"1031782102291049","count":223,"featured":-1,"original":"Jason ♥️ Mae Niña","facebook":"https://www.facebook.com/media/set/?set=a.1031782102291049&type=3"},{"id":82,"title":"Jason & Mae Niña","category":"Prenups","photos":["covers/1025731489562777.jpg"],"album":"1025731489562777","count":76,"featured":-1,"original":"~ Jason & Mae Niña ~","facebook":"https://www.facebook.com/media/set/?set=a.1025731489562777&type=3"},{"id":83,"title":"Stanley Turns 1","category":"Birthdays","photos":["covers/1022964629839463.jpg"],"album":"1022964629839463","count":107,"featured":-1,"original":"~STANLEY TURNS 1~","facebook":"https://www.facebook.com/media/set/?set=a.1022964629839463&type=3"},{"id":84,"title":"Jestoni & Leizel","category":"Weddings","photos":["covers/1022954113173848.jpg"],"album":"1022954113173848","count":250,"featured":-1,"original":"~Jestoni & Leizel~","facebook":"https://www.facebook.com/media/set/?set=a.1022954113173848&type=3"},{"id":85,"title":"Gilbert & Irish","category":"Couples","photos":["covers/1010176894451570.jpg"],"album":"1010176894451570","count":130,"featured":-1,"original":"~ Gilbert & Irish ~","facebook":"https://www.facebook.com/media/set/?set=a.1010176894451570&type=3"},{"id":87,"title":"Gilben & Adeth","category":"Weddings","photos":["covers/985776106891649.jpg"],"album":"985776106891649","count":127,"featured":-1,"original":"~ Gilben & Adeth ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.985776106891649&type=3"},{"id":88,"title":"Joy at 50","category":"Birthdays","photos":["covers/984729040329689.jpg"],"album":"984729040329689","count":217,"featured":-1,"original":"~ JOY @ Fifthy ~","facebook":"https://www.facebook.com/media/set/?set=a.984729040329689&type=3"},{"id":89,"title":"Hiraya Amari Turns ONE","category":"Birthdays","photos":["covers/976808887788371.jpg"],"album":"976808887788371","count":262,"featured":-1,"original":"HIRAYA AMARI Turns ONE","facebook":"https://www.facebook.com/media/set/?set=a.976808887788371&type=3"},{"id":90,"title":"Janice & Rodi Lyno","category":"Weddings","photos":["covers/969930291809564.jpg"],"album":"969930291809564","count":221,"featured":-1,"original":"- Janice & Rodi Lyno -","facebook":"https://www.facebook.com/media/set/?set=a.969930291809564&type=3"},{"id":91,"title":"Gylianne at 18","category":"Debuts","photos":["covers/968921175243809.jpg"],"album":"968921175243809","count":226,"featured":-1,"original":"~ G y l i a n n e X V I I I ~","facebook":"https://www.facebook.com/media/set/?set=a.968921175243809&type=3"},{"id":92,"title":"Melvin & Luzvel","category":"Weddings","photos":["covers/963689235767003.jpg"],"album":"963689235767003","count":226,"featured":-1,"original":"~ Melvin & Luzvel ~","facebook":"https://www.facebook.com/media/set/?set=a.963689235767003&type=3"},{"id":93,"title":"John & Anne","category":"Weddings","photos":["covers/959471562855437.jpg"],"album":"959471562855437","count":237,"featured":-1,"original":"John & Anne Wedding","facebook":"https://www.facebook.com/media/set/?set=a.959471562855437&type=3"},{"id":96,"title":"Meling at 85","category":"Birthdays","photos":["covers/920020396800554.jpg"],"album":"920020396800554","count":122,"featured":-1,"original":"~ MELING @ 85 ~","facebook":"https://www.facebook.com/media/set/?set=a.920020396800554&type=3"},{"id":98,"title":"Untitled album · Rings","category":"Couples","photos":["covers/904970181638909.jpg"],"album":"904970181638909","count":174,"featured":-1,"original":"Untitled album","facebook":"https://www.facebook.com/media/set/?set=a.904970181638909&type=3"},{"id":99,"title":"Aerielle at 3","category":"Birthdays","photos":["covers/900186092117318.jpg"],"album":"900186092117318","count":148,"featured":-1,"original":"AERIELLE @ 3","facebook":"https://www.facebook.com/media/set/?set=a.900186092117318&type=3"},{"id":100,"title":"Darrel & Sherlyn","category":"Weddings","photos":["covers/899378848864709.jpg"],"album":"899378848864709","count":227,"featured":-1,"original":"Darrel & Sherlyn Wedding","facebook":"https://www.facebook.com/media/set/?set=a.899378848864709&type=3"},{"id":101,"title":"Conception at 60","category":"Birthdays","photos":["covers/898177398984854.jpg"],"album":"898177398984854","count":147,"featured":-1,"original":"Conception @ 60","facebook":"https://www.facebook.com/media/set/?set=a.898177398984854&type=3"},{"id":102,"title":"Bato I Prince & Princess of Hearts 2024","category":"Events","photos":["covers/889282889874305.jpg"],"album":"889282889874305","count":154,"featured":-1,"original":"BATO I Prince & Princess of Hearts 2024","facebook":"https://www.facebook.com/media/set/?set=a.889282889874305&type=3"},{"id":103,"title":"Lydia","category":"Birthdays","photos":["covers/884507363685191.jpg"],"album":"884507363685191","count":119,"featured":-1,"original":"~ L Y D i A ~","facebook":"https://www.facebook.com/media/set/?set=a.884507363685191&type=3"},{"id":105,"title":"Eindrea at XVII","category":"Birthdays","photos":["covers/854448003357794.jpg"],"album":"854448003357794","count":163,"featured":-1,"original":"~EiNDREA~ @ XVII","facebook":"https://www.facebook.com/media/set/?set=a.854448003357794&type=3"},{"id":106,"title":"Lloyd & Shara","category":"Weddings","photos":["covers/853781483424446.jpg"],"album":"853781483424446","count":273,"featured":-1,"original":"~ Lloyd & Shara ~ The Wedding","facebook":"https://www.facebook.com/media/set/?set=a.853781483424446&type=3"},{"id":107,"title":"Jurdy Bryle at 2","category":"Birthdays","photos":["covers/851907780278483.jpg"],"album":"851907780278483","count":158,"featured":-1,"original":"~Jurdy Bryle @ 2 ~","facebook":"https://www.facebook.com/media/set/?set=a.851907780278483&type=3"},{"id":108,"title":"Jayson & Robeylyn","category":"Weddings","photos":["covers/848698003932794.jpg"],"album":"848698003932794","count":216,"featured":-1,"original":"~ JAYSON & ROBEYLYN ~","facebook":"https://www.facebook.com/media/set/?set=a.848698003932794&type=3"},{"id":109,"title":"Lanny at 50","category":"Birthdays","photos":["covers/848535170615744.jpg"],"album":"848535170615744","count":157,"featured":-1,"original":"~ LANNY @ 50 ~","facebook":"https://www.facebook.com/media/set/?set=a.848535170615744&type=3"},{"id":110,"title":"Jey & Marife","category":"Couples","photos":["covers/841339984668596.jpg"],"album":"841339984668596","count":152,"featured":-1,"original":"~ JEY & MARiFE ~","facebook":"https://www.facebook.com/media/set/?set=a.841339984668596&type=3"},{"id":111,"title":"Angelo & Leslie","category":"Couples","photos":["covers/830229725779622.jpg"],"album":"830229725779622","count":205,"featured":-1,"original":"~ A N G E L O & L E S L I E ~","facebook":"https://www.facebook.com/media/set/?set=a.830229725779622&type=3"},{"id":112,"title":"Leo & Eleen","category":"Weddings","photos":["covers/825367109599217.jpg"],"album":"825367109599217","count":193,"featured":-1,"original":"~ L E O & E L E E N ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.825367109599217&type=3"},{"id":113,"title":"Aira Turns 18","category":"Debuts","photos":["covers/820719606730634.jpg"],"album":"820719606730634","count":129,"featured":-1,"original":"~ AiRA ~ Turns 18","facebook":"https://www.facebook.com/media/set/?set=a.820719606730634&type=3"},{"id":114,"title":"Samuel & Rica","category":"Weddings","photos":["covers/816446473824614.jpg"],"album":"816446473824614","count":181,"featured":-1,"original":"SAMUEL & RICA Wedding","facebook":"https://www.facebook.com/media/set/?set=a.816446473824614&type=3"},{"id":115,"title":"Erwin & Irene","category":"Weddings","photos":["covers/792645879538007.jpg"],"album":"792645879538007","count":154,"featured":-1,"original":"~ ERWIN & IRENE ~","facebook":"https://www.facebook.com/media/set/?set=a.792645879538007&type=3"},{"id":116,"title":"Julius & Vhinjealeen","category":"Couples","photos":["covers/782441553891773.jpg"],"album":"782441553891773","count":211,"featured":-1,"original":"~ JULIUS & VHINJEALEEN ~","facebook":"https://www.facebook.com/media/set/?set=a.782441553891773&type=3"},{"id":118,"title":"MCS at 100 Years","category":"Events","photos":["covers/754801089989153.jpg"],"album":"754801089989153","count":447,"featured":-1,"original":"MCS @ 100 Years","facebook":"https://www.facebook.com/media/set/?set=a.754801089989153&type=3"},{"id":120,"title":"Melvin & Jeanette","category":"Weddings","photos":["covers/716268637175732.jpg"],"album":"716268637175732","count":148,"featured":-1,"original":"Melvin & Jeanette Wedding","facebook":"https://www.facebook.com/media/set/?set=a.716268637175732&type=3"},{"id":121,"title":"Sherwin & Marife","category":"Weddings","photos":["covers/700624735406789.jpg"],"album":"700624735406789","count":94,"featured":-1,"original":"- S H E R W i N & M A R i F E -","facebook":"https://www.facebook.com/media/set/?set=a.700624735406789&type=3"},{"id":122,"title":"Daryl & Ginalyn","category":"Weddings","photos":["covers/695277749274821.jpg"],"album":"695277749274821","count":118,"featured":-1,"original":"~ DARYL & GINALYN ~ Weeding Photo Teaser","facebook":"https://www.facebook.com/media/set/?set=a.695277749274821&type=3"},{"id":123,"title":"Dheanes at 18","category":"Debuts","photos":["covers/676405711162025.jpg"],"album":"676405711162025","count":168,"featured":-1,"original":"~ D H E A N E S ~ turns Eighteen","facebook":"https://www.facebook.com/media/set/?set=a.676405711162025&type=3"},{"id":125,"title":"Jonathan & Princess","category":"Weddings","photos":["covers/611447847657812.jpg"],"album":"611447847657812","count":110,"featured":-1,"original":"~ JONATHAN & PRINCESS ~","facebook":"https://www.facebook.com/media/set/?set=a.611447847657812&type=3"},{"id":126,"title":"Nem & Jen","category":"Weddings","photos":["covers/601076392028291.jpg"],"album":"601076392028291","count":119,"featured":-1,"original":"~ NEM & JEN ~","facebook":"https://www.facebook.com/media/set/?set=a.601076392028291&type=3"},{"id":127,"title":"Alexa at 18","category":"Debuts","photos":["covers/559148959554368.jpg"],"album":"559148959554368","count":116,"featured":-1,"original":"ALEXA @ 18","facebook":"https://www.facebook.com/media/set/?set=a.559148959554368&type=3"},{"id":128,"title":"SPED Pajama Night","category":"Events","photos":["covers/557632443039353.jpg"],"album":"557632443039353","count":135,"featured":-1,"original":"SPED Pajama Night","facebook":"https://www.facebook.com/media/set/?set=a.557632443039353&type=3"},{"id":129,"title":"Gamaliela Marie at 18","category":"Debuts","photos":["covers/550722107063720.jpg"],"album":"550722107063720","count":132,"featured":-1,"original":"GAMALIELA MARIE @ 18","facebook":"https://www.facebook.com/media/set/?set=a.550722107063720&type=3"},{"id":130,"title":"Raymond & Sharmaine","category":"Weddings","photos":["covers/497816112354320.jpg"],"album":"497816112354320","count":116,"featured":-1,"original":"~ RAYMOND & SHARMAiNE ~ The Wedding","facebook":"https://www.facebook.com/media/set/?set=a.497816112354320&type=3"},{"id":131,"title":"Davy & Arianne","category":"Weddings","photos":["covers/467164238752841.jpg"],"album":"467164238752841","count":124,"featured":-1,"original":"- D A V Y + A R i A N N E - Wedding","facebook":"https://www.facebook.com/media/set/?set=a.467164238752841&type=3"},{"id":132,"title":"Jergin & Jupiter","category":"Weddings","photos":["covers/466047372197861.jpg"],"album":"466047372197861","count":133,"featured":-1,"original":"JERGIN & JUPITER WEDDING","facebook":"https://www.facebook.com/media/set/?set=a.466047372197861&type=3"},{"id":133,"title":"Yoben & Audrey","category":"Weddings","photos":["covers/3032165177024496.jpg"],"album":"3032165177024496","count":98,"featured":-1,"original":"YOBEN & AUDREY","facebook":"https://www.facebook.com/media/set/?set=a.3032165177024496&type=3"},{"id":134,"title":"ONE Camp ZAQ","category":"Events","photos":["covers/3021260264781654.jpg"],"album":"3021260264781654","count":51,"featured":-1,"original":"ONE CAMP ZAQ","facebook":"https://www.facebook.com/media/set/?set=a.3021260264781654&type=3"},{"id":135,"title":"Noven & Faye","category":"Weddings","photos":["covers/3017708995136781.jpg"],"album":"3017708995136781","count":84,"featured":-1,"original":"~ N O V E N + F A Y E ~","facebook":"https://www.facebook.com/media/set/?set=a.3017708995136781&type=3"},{"id":136,"title":"The Wedding of Bryan & Cherry","category":"Weddings","photos":["covers/3007906736117007.jpg"],"album":"3007906736117007","count":70,"featured":-1,"original":"The Wedding of Bryan & Cherry","facebook":"https://www.facebook.com/media/set/?set=a.3007906736117007&type=3"},{"id":137,"title":"Bryan & Cherry","category":"Prenups","photos":["covers/2999274406980240.jpg"],"album":"2999274406980240","count":28,"featured":-1,"original":"BRYAN & CHERRY","facebook":"https://www.facebook.com/media/set/?set=a.2999274406980240&type=3"},{"id":138,"title":"Rob & Vanz","category":"Weddings","photos":["covers/2984016141839400.jpg"],"album":"2984016141839400","count":87,"featured":-1,"original":"~ ROB & VANZ ~","facebook":"https://www.facebook.com/media/set/?set=a.2984016141839400&type=3"},{"id":140,"title":"Julius & Desiree","category":"Weddings","photos":["covers/2941137619460586.jpg"],"album":"2941137619460586","count":117,"featured":-1,"original":"~ JULIUS & DESIREE ~","facebook":"https://www.facebook.com/media/set/?set=a.2941137619460586&type=3"},{"id":142,"title":"Melbert & Joan","category":"Weddings","photos":["covers/2925871474320534.jpg"],"album":"2925871474320534","count":112,"featured":-1,"original":"MELBERT & JOAN","facebook":"https://www.facebook.com/media/set/?set=a.2925871474320534&type=3"},{"id":143,"title":"John & Ann","category":"Weddings","photos":["covers/2923303731243975.jpg"],"album":"2923303731243975","count":110,"featured":-1,"original":"John & Ann","facebook":"https://www.facebook.com/media/set/?set=a.2923303731243975&type=3"},{"id":144,"title":"Consolacion at 71","category":"Birthdays","photos":["covers/2904528963121452.jpg"],"album":"2904528963121452","count":87,"featured":-1,"original":"CONSOLACION @ 71","facebook":"https://www.facebook.com/media/set/?set=a.2904528963121452&type=3"},{"id":145,"title":"Leo + Lyn","category":"Weddings","photos":["covers/2893426537565028.jpg"],"album":"2893426537565028","count":117,"featured":-1,"original":"LEO + LYN Wedding","facebook":"https://www.facebook.com/media/set/?set=a.2893426537565028&type=3"},{"id":146,"title":"Michaemjid + Angel","category":"Couples","photos":["covers/2889454987962183.jpg"],"album":"2889454987962183","count":129,"featured":-1,"original":"~ MICHAEMJID + ANGEL ~","facebook":"https://www.facebook.com/media/set/?set=a.2889454987962183&type=3"},{"id":147,"title":"Leo & Lyn","category":"Prenups","photos":["covers/2888439354730413.jpg"],"album":"2888439354730413","count":21,"featured":-1,"original":"~ L E O + L Y N ~","facebook":"https://www.facebook.com/media/set/?set=a.2888439354730413&type=3"},{"id":148,"title":"Joemil & Mariele","category":"Weddings","photos":["covers/2879476822293333.jpg"],"album":"2879476822293333","count":130,"featured":-1,"original":"~J O E M i L & M A R i E L E ~","facebook":"https://www.facebook.com/media/set/?set=a.2879476822293333&type=3"},{"id":149,"title":"Peter + Namie","category":"Couples","photos":["covers/2537521259822226.jpg"],"album":"2537521259822226","count":90,"featured":-1,"original":"Peter + Namie","facebook":"https://www.facebook.com/media/set/?set=a.2537521259822226&type=3"},{"id":150,"title":"Marc & Nemia","category":"Weddings","photos":["covers/2465189907055362.jpg"],"album":"2465189907055362","count":80,"featured":-1,"original":"Marc & Nemia Wedding","facebook":"https://www.facebook.com/media/set/?set=a.2465189907055362&type=3"},{"id":151,"title":"Arnel & Junally","category":"Weddings","photos":["covers/2372133536361000.jpg"],"album":"2372133536361000","count":79,"featured":-1,"original":"ARNEL & JUNALLY The Wedding","facebook":"https://www.facebook.com/media/set/?set=a.2372133536361000&type=3"},{"id":152,"title":"Boyet & Tria","category":"Weddings","photos":["covers/2370483249859362.jpg"],"album":"2370483249859362","count":81,"featured":-1,"original":"~ B O Y E T & T R I A ~","facebook":"https://www.facebook.com/media/set/?set=a.2370483249859362&type=3"},{"id":153,"title":"Erning & Daya Golden","category":"Weddings","photos":["covers/2346007505640270.jpg"],"album":"2346007505640270","count":51,"featured":-1,"original":"Erning & Daya Golden Wedding","facebook":"https://www.facebook.com/media/set/?set=a.2346007505640270&type=3"},{"id":154,"title":"Joel + Rosaly","category":"Weddings","photos":["covers/2332010387039982.jpg"],"album":"2332010387039982","count":41,"featured":-1,"original":"Joel + Rosaly Wedding Teaser","facebook":"https://www.facebook.com/media/set/?set=a.2332010387039982&type=3"},{"id":155,"title":"Barry+Ann","category":"Weddings","photos":["covers/2324895241084830.jpg"],"album":"2324895241084830","count":53,"featured":-1,"original":"~ BARRY+ANN ~ Wedding","facebook":"https://www.facebook.com/media/set/?set=a.2324895241084830&type=3"},{"id":157,"title":"Ruhmar & Judeamae","category":"Prenups","photos":["covers/2312958438945177.jpg"],"album":"2312958438945177","count":10,"featured":-1,"original":"~ R U H M A R & J U D E A M A E ~ Prenup teaser 2","facebook":"https://www.facebook.com/media/set/?set=a.2312958438945177&type=3"},{"id":158,"title":"Junjun & Leslie","category":"Weddings","photos":["covers/2303288653245489.jpg"],"album":"2303288653245489","count":79,"featured":-1,"original":"~ J U N J U N & L E S L I E ~","facebook":"https://www.facebook.com/media/set/?set=a.2303288653245489&type=3"},{"id":159,"title":"John Alvin + Apple Joy","category":"Couples","photos":["covers/2296487483925606.jpg"],"album":"2296487483925606","count":25,"featured":-1,"original":"John Alvin + Apple Joy","facebook":"https://www.facebook.com/media/set/?set=a.2296487483925606&type=3"},{"id":160,"title":"Jesh & Paul","category":"Weddings","photos":["covers/2263664673874554.jpg"],"album":"2263664673874554","count":46,"featured":-1,"original":"~ J E S H + P A U L ~","facebook":"https://www.facebook.com/media/set/?set=a.2263664673874554&type=3"},{"id":161,"title":"Dionizy & Cheryl","category":"Couples","photos":["covers/2260940654146956.jpg"],"album":"2260940654146956","count":29,"featured":-1,"original":"~ D i O N i Z Y + C H E R Y L ~","facebook":"https://www.facebook.com/media/set/?set=a.2260940654146956&type=3"},{"id":162,"title":"Rolito & Christine","category":"Weddings","photos":["covers/2222130841361271.jpg"],"album":"2222130841361271","count":55,"featured":-1,"original":"~ R O L I T O + C H R I S T I N E ~","facebook":"https://www.facebook.com/media/set/?set=a.2222130841361271&type=3"},{"id":163,"title":"Christian & Rosalie","category":"Weddings","photos":["covers/2203795909861431.jpg"],"album":"2203795909861431","count":28,"featured":-1,"original":"Christian & Rosalie Wedding","facebook":"https://www.facebook.com/media/set/?set=a.2203795909861431&type=3"},{"id":165,"title":"Mark & Veron","category":"Weddings","photos":["covers/2176090205965335.jpg"],"album":"2176090205965335","count":33,"featured":-1,"original":"Mark & Veron Wedding","facebook":"https://www.facebook.com/media/set/?set=a.2176090205965335&type=3"},{"id":166,"title":"Rienna & Crisente","category":"Prenups","photos":["covers/2174995562741466.jpg"],"album":"2174995562741466","count":42,"featured":-1,"original":"~ R I E N N A & C R I S E N T E ~ Prenup Session","facebook":"https://www.facebook.com/media/set/?set=a.2174995562741466&type=3"},{"id":167,"title":"Feliciano & Maerose","category":"Weddings","photos":["covers/2170006569907032.jpg"],"album":"2170006569907032","count":65,"featured":-1,"original":"~ F E L I C I A N O & M A E R O S E ~ Weeding Teaser","facebook":"https://www.facebook.com/media/set/?set=a.2170006569907032&type=3"},{"id":168,"title":"Jerry + Cindy","category":"Couples","photos":["covers/2120931348147888.jpg"],"album":"2120931348147888","count":53,"featured":-1,"original":"Jerry + Cindy","facebook":"https://www.facebook.com/media/set/?set=a.2120931348147888&type=3"},{"id":169,"title":"Jonathan & Bonita 07.16.18","category":"Weddings","photos":["covers/2108302626077427.jpg"],"album":"2108302626077427","count":29,"featured":-1,"original":"Jonathan & Bonita 07.16.18","facebook":"https://www.facebook.com/media/set/?set=a.2108302626077427&type=3"},{"id":170,"title":"Menard + Jhai Prenup 4 days Session","category":"Prenups","photos":["covers/2107455909495432.jpg"],"album":"2107455909495432","count":16,"featured":-1,"original":"Menard + Jhai Prenup 4 days Session","facebook":"https://www.facebook.com/media/set/?set=a.2107455909495432&type=3"},{"id":171,"title":"Menard & Jhai 07.14.18","category":"Couples","photos":["covers/2107447142829642.jpg"],"album":"2107447142829642","count":42,"featured":-1,"original":"Menard & Jhai 07.14.18","facebook":"https://www.facebook.com/media/set/?set=a.2107447142829642&type=3"},{"id":172,"title":"Untitled album · Motorcycle session","category":"Prenups","photos":["covers/2099853816922308.jpg"],"album":"2099853816922308","count":12,"featured":-1,"original":"Untitled album","facebook":"https://www.facebook.com/media/set/?set=a.2099853816922308&type=3"},{"id":173,"title":"Mylyne at 18 part 1","category":"Debuts","photos":["covers/2033459566895067.jpg"],"album":"2033459566895067","count":303,"featured":-1,"original":"Mylyne @ 18 part 1","facebook":"https://www.facebook.com/media/set/?set=a.2033459566895067&type=3"},{"id":174,"title":"Jun & Sally","category":"Weddings","photos":["covers/1834541620120197.jpg"],"album":"1834541620120197","count":17,"featured":-1,"original":"Jun & Sally Wedding","facebook":"https://www.facebook.com/media/set/?set=a.1834541620120197&type=3"},{"id":175,"title":"Lola Arsenia at 81","category":"Birthdays","photos":["covers/1826817850892574.jpg"],"album":"1826817850892574","count":132,"featured":-1,"original":"Lola Arsenia @ 81","facebook":"https://www.facebook.com/media/set/?set=a.1826817850892574&type=3"},{"id":176,"title":"Jun and Sally","category":"Prenups","photos":["covers/1826816664226026.jpg"],"album":"1826816664226026","count":5,"featured":-1,"original":"Jun and Sally","facebook":"https://www.facebook.com/media/set/?set=a.1826816664226026&type=3"},{"id":177,"title":"Blessy at 1","category":"Birthdays","photos":["covers/1826808567560169.jpg"],"album":"1826808567560169","count":10,"featured":-1,"original":"Blessy @ 1","facebook":"https://www.facebook.com/media/set/?set=a.1826808567560169&type=3"},{"id":178,"title":"Ritchard & Jersey Prenuptial photos","category":"Prenups","photos":["covers/1826801254227567.jpg"],"album":"1826801254227567","count":6,"featured":-1,"original":"Ritchard & Jersey Prenuptial photos","facebook":"https://www.facebook.com/media/set/?set=a.1826801254227567&type=3"},{"id":179,"title":"Sean at 18 Bohemian Party","category":"Debuts","photos":["covers/1738670279707332.jpg"],"album":"1738670279707332","count":248,"featured":-1,"original":"Sean @ 18 BOHEMIAN PARTY","facebook":"https://www.facebook.com/media/set/?set=a.1738670279707332&type=3"}],"types":["Wedding","Prenup","Debut","Birthday","Portrait","Special event","Sports","Other"]};
+const largeImages=new Set(["photos/walk.jpg","covers/1415671517235437.jpg","covers/1140723241396934.jpg","covers/925830839552843.jpg","covers/1448959703906618.jpg","covers/864702335665694.jpg","covers/2176400019267687.jpg","covers/1460830712719517.jpg","covers/1262577022544888.jpg","covers/1432835788852343.jpg","covers/1208813674587890.jpg","covers/2938406419733706.jpg","covers/932843155518278.jpg","covers/750067100462552.jpg","covers/1065020332300559.jpg","photos/hills.jpg","photos/reflection.jpg","photos/garden.jpg"])
 const originURL='https://gdzhhlglqkorwjixgafx.supabase.co'
 const publishable='sb_publishable_xna0jUbP2s8v7s6CtJQfrg_41KlDBLU'
 const storageURL=originURL+'/storage/v1/object/public/portfolio/'
-
+const embedded=window.studioImages
+const images=Object.fromEntries(Object.entries(embedded).map(([k,v])=>["/"+k,v]))
 const originals=new Map(Object.entries(embedded).map(([key,url])=>[url,key]))
 function imageURL(path){
  if(Object.hasOwn(embedded,path))return embedded[path]
@@ -455,7 +761,7 @@ function galleryList(changes){
   if(change.removed)all.delete(change.id)
   else all.set(change.id,{...all.get(change.id),...change})
  }
- return Array.from(all.values(),g=>({...g,photos:g.photos.map(imageURL)}))
+ return Array.from(all.values(),g=>({ ...g,large:largeImages.has(g.photos[0])||g.photos[0].startsWith('cloud/'),photos:g.photos.map(imageURL)}))
 }
 let session,expiry
 function forget(){
@@ -474,7 +780,7 @@ async function send(path,body,auth=false,format='application/json'){
  catch{throw Error('Could not reach the studio. Check your connection or message Arnel on Facebook.')}
  const result=res.status===204?{}:await res.json().catch(()=>null)
  if(!res.ok){
-  if(auth&&res.status===401)forget()
+  if(auth&&[401,403].includes(res.status)&&path.includes('studio_api'))forget()
   const safe=['P0001','PT409','PT429'].includes(result?.code)
   const message=safe?result.message:res.status===403?'This account does not have studio access.':path.includes('/token')?'Check your email and studio password.':res.status===401?'Please sign in again.':result?.code==='23514'?'Check the form fields and payment amount.':'Unable to save or load studio data. Please try again.'
   throw Object.assign(Error(message),{status:res.status})
@@ -483,8 +789,9 @@ async function send(path,body,auth=false,format='application/json'){
 }
 async function api(action,p={}){
  if(action==='login'){
+  clearTimeout(expiry)
   session=await send('/auth/v1/token?grant_type=password',{email:p.email.trim(),password:p.password})
-  try{await api('admin')}catch(e){await api('logout');throw e}
+  try{await api('admin')}catch(e){if(session)await api('logout');throw e}
   expiry=setTimeout(forget,Math.max(1,session.expires_in-15)*1000)
   return
  }
@@ -511,212 +818,17 @@ async function api(action,p={}){
    const {busy,today,edits}=await send(rpc,{action})
    return {types:snapshot.types,today,busy,galleries:galleryList(edits)}
   }catch(e){
-   if(/^#(calendar|booking|admin)/.test(location.hash))throw e
+   if(/^#(calendar|book|admin)/.test(location.hash))throw e
    notify('Studio offline. Showing saved albums.')
-   return {types:snapshot.types,galleries:galleryList([])}
+   return {types:snapshot.types,today,busy:[],galleries:galleryList([])}
   }
  }
  return send(rpc,{action,p},action!=='request')
 }
 
 
-const reduced=matchMedia('(prefers-reduced-motion: reduce)')
-const easing='cubic-bezier(.22,.72,.24,1)'
-function reveal(el,x=0,y=10,delay=0){
- if(!el||reduced.matches)return
- el.animate([{opacity:0,transform:'translate('+x+'px,'+y+'px)'},{opacity:1,transform:'none'}],
-  {duration:290,easing,delay,fill:'backwards'})
-}
-
-// Only replace the visible photo once its successor has decoded.
-async function swapPhoto(img,src,position='center'){
- img.dataset.pending=src
- if(img.getAttribute('src')===src)return
- if(!img.naturalWidth||reduced.matches){
-  img.style.objectPosition=position;img.src=src;return
- }
- const next=new Image()
- next.src=src
- try{await next.decode()}catch{
-  if(img.isConnected&&img.dataset.pending===src)notify('Unable to load this photo.')
-  return
- }
- if(!img.isConnected||img.dataset.pending!==src||img.getAttribute('src')===src)return
- img.parentElement.querySelector('.previousShot')?.remove()
- const old=img.cloneNode()
- old.removeAttribute('id');old.setAttribute('aria-hidden','true');old.className='previousShot'
- img.after(old)
- img.style.objectPosition=position;img.src=src
- if(reduced.matches){old.remove();return}
- const fade=old.animate([{opacity:1},{opacity:0}],{duration:350,easing:'ease-in-out'})
- fade.onfinish=fade.oncancel=()=>old.remove()
-}
-
-let transition
-async function navigate(update){
- transition?.skipTransition()
- if(!app.firstElementChild||reduced.matches||!document.startViewTransition||document.hidden){
-  await update()
-  reveal($('main')||$('.login'))
-  return
- }
- const change=document.startViewTransition(update)
- transition=change
- change.ready.catch(()=>{}) // Another navigation can supersede this one.
- try{await change.finished}finally{if(transition===change)transition=null}
-}
-
-
-let timer
-function notify(s){$('#notice').textContent=s;clearTimeout(timer);timer=setTimeout(()=>$('#notice').textContent='',5000)}
-function openPanel(html){modal.innerHTML='<button class="close" aria-label="Close">×</button>'+html;modal.querySelector('.close').onclick=()=>modal.close();modal.showModal()}
+const fmt=(d,opt={month:'short',day:'numeric',year:'numeric'})=>new Date(d+'T12:00:00').toLocaleDateString('en-US',opt)
 const opts=(list,pick)=>list.map(x=>`<option ${pick===x?'selected':''}>${esc(x)}</option>`).join('')
-function shell(page,body){
- app.innerHTML=`<header>${logo}<nav>${['Portfolio','About','Services'].map(n=>`<a class="${page===n.toLowerCase()?'active':''}" href="#${n.toLowerCase()}">${n==='About'?'About Arnel':n}</a>`).join('')}</nav>${book}<button id="menu" aria-label="Navigation menu" aria-expanded="false">☰</button></header><main>${body}</main>
- <footer><span>© Arnel Solana Photography</span><span>Maasin, Philippines</span><div><a href="${fb}" target="_blank" rel="noopener">Facebook</a> &nbsp; / &nbsp; <a href="${msg}" target="_blank" rel="noopener">Messenger</a></div></footer>`
- $('#menu').onclick=e=>e.currentTarget.setAttribute('aria-expanded',$('nav').classList.toggle('open'))
-}
-const cta=`<section class="inquiry row"><div><h2>Planning a shoot?</h2><p>Send me your date and venue. I’ll reply with a quote.</p></div>${book}</section>`
-const catalog=()=>site.galleries.filter(g=>g.category!=='Page photos')
-const ranked=()=>catalog().filter(g=>g.featured>=0).sort((a,b)=>a.featured-b.featured)
-const totalLabel=g=>g.facebook?g.count.toLocaleString('en-US')+' items':g.photos.length+' photo'+(g.photos.length===1?'':'s')
-const displayTitle=g=>g.id===2&&g.title==='Above the hills'?'A hillside prenup':g.title
-function cards(gs){
- return gs.map(g=>`<a class="album" href="#gallery/${g.id}"><div class="cover"><img src="${g.photos[0]}" alt="" loading="lazy"></div><div class="caption"><h3>${esc(displayTitle(g))}</h3><span>${esc(g.category)}</span></div><span class="amount">${totalLabel(g)}</span></a>`).join('')||'<p>No albums found. Try a different name or category.</p>'
-}
-function home(){
- const gs=catalog(),lead=gs.find(g=>g.id===2)||gs[0],featured=ranked()
- const picks=[2,1,10].map(n=>featured.find(g=>g.featured===n)).filter(Boolean)
- const rest=[...new Set([...picks,...featured,...gs])].filter(g=>g!==lead).slice(0,3)
- const pics=lead?.photos||[embedded['photos/hills.jpg']]
- const href=lead?'#gallery/'+lead.id:'#portfolio'
- const spreads=Math.ceil(pics.length/2)
- shell('home',`<section class="spread">
- <div class="prints"><a href="${href}"><img id="slide" alt="${esc(lead?displayTitle(lead):'Maasin')}"></a>
- ${pics.length>1?`<a href="${href}"><img id="companion" alt="Another photograph from the same session"></a>`:''}</div>
- <div class="printNotes"><div><h1><a href="${href}">${esc(lead?displayTitle(lead):'Arnel Solana')}</a></h1>
- <a class="viewSet" href="${href}">${pics.length===4?'View all four photographs':'View album'} &nbsp; ↗</a></div>
- ${spreads>1?`<div class="switcher"><span id="current" aria-live="polite"></span><button aria-label="Previous photo pair" id="prev">←</button><button aria-label="Next photo pair" id="next">→</button></div>`:''}</div>
- </section>
- <section class="archive selections"><div class="row"><h2>From the albums</h2><a class="quiet" href="#portfolio/index">Browse by name</a></div><div class="albumGrid">${cards(rest)}</div><a class="full" href="#portfolio/photos">See the full portfolio</a></section>${cta}`)
- let i=0
- function slide(d){
- i=(i+d+spreads)%spreads
- const p=pics[i*2],other=pics[(i*2+1)%pics.length]
- swapPhoto($('#slide'),p,p.includes('hills')?'32% center':p.includes('garden')?'80% center':'center')
- if($('#companion'))swapPhoto($('#companion'),other,other.includes('reflection')?'center 29%':'center')
- if($('#current'))$('#current').textContent=String(i+1).padStart(2,'0')+'   /   '+String(spreads).padStart(2,'0')
- }
- if($('#prev')){
- $('#prev').onclick=()=>slide(-1);$('#next').onclick=()=>slide(1)
- keyHandler=e=>{if(e.key==='ArrowRight')slide(1);if(e.key==='ArrowLeft')slide(-1)}
- }
- slide(0)
-}
-
-
-let indexMode=false
-
-
-let filter='All',query='',limit=12,lastScroll=0
-function simplify(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g,'')}
-function portfolio(mode){
- if(mode==='index'||mode==='photos'){indexMode=mode==='index';query='';filter='All';lastScroll=0;limit=12}
- if(mode)history.replaceState(null,'','#portfolio')
- const gs=catalog()
- const featured=ranked(),picks=[0,8,11,7,5,9].map(i=>featured.find(g=>g.featured===i)).filter(Boolean)
- const ordered=[...new Set([...picks,...featured,...gs])]
- const order=['Weddings','Prenups','Debuts','Birthdays','Couples','Events','Sports']
- const priority=c=>order.includes(c)?order.indexOf(c):order.length
- const cats=[...new Set(ordered.map(x=>x.category))].sort((a,b)=>priority(a)-priority(b))
- if(!cats.includes(filter))filter='All'
- shell('portfolio',`<section class="archive library"><div class="archiveHead"><h1>Portfolio</h1><label class="find"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M12 12L19 19"/></svg><input id="search" type="search" placeholder="Find a name or event" aria-label="Search albums"></label></div>
- <div class="tools"><div id="filters"></div><div class="views"><button id="photosView">Photos</button><button id="indexView">Name index</button></div></div><span id="result" aria-live="polite"></span><div class="albumGrid"></div><button class="line" id="more">More albums ↓</button>
- <div class="external"><a href="${fb}&sk=photos" target="_blank" rel="noopener">All Facebook photos ↗</a> · <a href="${fb}&sk=photos_albums" target="_blank" rel="noopener">Facebook albums ↗</a></div></section>${cta}`)
- function paint(mode){
- const q=simplify(query)
- const list=ordered.filter(g=>(filter==='All'||g.category===filter)&&simplify([g.title,displayTitle(g),g.original,g.category].join(' ')).includes(q))
- const grid=$('.albumGrid')
- grid.classList.toggle('byName',indexMode)
- $('#photosView').setAttribute('aria-pressed',!indexMode)
- $('#indexView').setAttribute('aria-pressed',indexMode)
- if(indexMode)list.sort((a,b)=>displayTitle(a).localeCompare(displayTitle(b)))
- const start=mode==='more'?grid.children.length:0
- if(start)grid.insertAdjacentHTML('beforeend',cards(list.slice(start,limit)))
- else grid.innerHTML=cards(list.slice(0,indexMode?list.length:limit))
- if(mode)Array.from(grid.children).slice(start,start+16).forEach((card,index)=>reveal(card,0,12,Math.min(index,7)*23))
- $('#result').textContent=query||filter!=='All'?list.length+' album'+(list.length===1?'':'s'):''
- $('#more').hidden=indexMode||list.length<=limit
- document.querySelectorAll('#filters button').forEach(b=>b.classList.toggle('active',b.textContent===filter))
- }
- for(const cat of ['All',...cats]){
- const b=document.createElement('button');b.textContent=cat;$('#filters').append(b)
- b.onclick=()=>{if(filter!==cat){filter=cat;limit=12;paint('filter')}}
- }
- $('#photosView').onclick=()=>{indexMode=false;paint('view')}
- $('#indexView').onclick=()=>{indexMode=true;paint('view')}
- $('#search').value=query
- $('#search').oninput=e=>{query=e.target.value;limit=12;paint()}
- $('#more').onclick=()=>{limit+=12;paint('more')}
- $('.albumGrid').onclick=()=>lastScroll=scrollY
- paint()
-
-}
-function facebookGallery(g){
- const related=catalog().filter(a=>a.category===g.category&&a.id!==g.id).slice(0,3)
- shell('portfolio',`<section class="archive detail"><a href="#portfolio">‹ &nbsp; Back to portfolio</a>
- <article class="albumDetail"><img src="${g.photos[0]}" alt="${esc(g.title)}"><div><small>${esc(g.category)}</small><h1>${esc(g.title)}</h1><p>${g.count.toLocaleString('en-US')} items on Facebook</p>
- <a href="${g.facebook}" class="btn" target="_blank" rel="noopener">View on Facebook <b>↗</b></a></div></article>
- ${related.length?'<h2>More albums in '+esc(g.category)+'</h2><div class="albumGrid">'+cards(related)+'</div>':''}</section>${cta}`)
-}
-
-
-let keyHandler
-function gallery(id){
- const g=site.galleries.find(x=>x.id===+id);if(!g)return portfolio();if(g.facebook&&g.photos.length===1)return facebookGallery(g)
- shell('portfolio',`<section class="wrap gallery"><div class="row"><a href="#portfolio">‹ &nbsp; Back to portfolio</a><span id="count"></span></div><small>${esc(g.category)} · Maasin</small><h1>${esc(displayTitle(g))}</h1>
- ${g.facebook?`<a class="line" href="${g.facebook}" target="_blank" rel="noopener">Full album on Facebook (${g.count}) ↗</a>`:""}<div id="viewer"><button aria-label="Previous photograph" id="left">‹</button><div class="photoFrame"><img id="photo" alt="${esc(g.title)}"></div><button id="right" aria-label="Next photograph">›</button><button id="expand" aria-label="Toggle enlarged view">⛶</button></div><div id="thumbs">${g.photos.map((p,i)=>`<button aria-label="Photograph ${i+1}"><img src="${p}" alt="" loading="lazy"></button>`).join('')}</div></section>${cta}`)
- let i=0,n=g.photos.length
- const thumbs=[...document.querySelectorAll('#thumbs button')]
- function view(index){
- i=(index+n)%n;swapPhoto($('#photo'),g.photos[i]);$('#count').textContent=(i+1)+'  /  '+n
- thumbs.forEach((b,j)=>b.classList.toggle('picked',i===j))
- $('#thumbs').scrollLeft=thumbs[i].offsetLeft-$('#thumbs').clientWidth/2+thumbs[i].offsetWidth/2
- }
- $('#left').onclick=()=>view(i-1);$('#right').onclick=()=>view(i+1)
- if(n===1)$('#left').disabled=$('#right').disabled=true
- $('#expand').onclick=$('#photo').onclick=()=>{const big=$('#viewer').classList.toggle('large');$('#expand').textContent=big?'×':'⛶';reveal($('.photoFrame'),0,0)}
- thumbs.forEach((b,j)=>b.onclick=()=>view(j));view(0)
- keyHandler=e=>{if(e.key==='ArrowLeft')view(i-1);if(e.key==='ArrowRight')view(i+1);if(e.key==='Escape'&&$('.large'))$('#expand').click()}
- let start;$('#photo').ontouchstart=e=>start=e.touches[0].clientX;$('#photo').ontouchend=e=>{let dx=start-e.changedTouches[0].clientX;if(Math.abs(dx)>50)view(i-Math.sign(dx))}
-}
-function calendar(el,selected,onPick){
- let first=site.today.slice(0,7),month=selected?.slice(0,7)||first
- function paint(){
- let d=new Date(month+'-01T12:00:00'),offset=(d.getDay()+6)%7,days=new Date(d.getFullYear(),d.getMonth()+1,0).getDate()
- el.innerHTML=`<div class="row"><h3>${d.toLocaleDateString('en-US',{month:'long',year:'numeric'})}</h3><button aria-label="Previous month" ${month<=first?'disabled':''}>‹</button><button aria-label="Next month">›</button></div><div class="month">${'Mon Tue Wed Thu Fri Sat Sun'.split(' ').map(x=>'<span>'+x+'</span>').join('')}${'<div></div>'.repeat(offset)}</div><div class="legend"><span>Available</span><span>Selected</span><span>Unavailable</span></div>`
- el.querySelectorAll('.row button').forEach((b,i)=>b.onclick=()=>{d.setMonth(d.getMonth()+(i?1:-1));month=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0');paint()
- const buttons=el.querySelectorAll('.row button')
- buttons[buttons[i].disabled?1:i].focus({preventScroll:true})
- reveal(el.querySelector('.month'),i?18:-18,0)
- reveal(el.querySelector('h3'),i?10:-10,0)
- })
- for(let i=1;i<=days;i++){
- const iso=month+'-'+String(i).padStart(2,'0'),b=document.createElement('button')
- b.textContent=i;b.disabled=iso<site.today||site.busy.includes(iso);b.setAttribute('aria-label',fmt(iso));b.setAttribute('aria-pressed',selected===iso)
- b.onclick=()=>{
- if(selected===iso){onPick(iso);return}
- el.querySelector('[aria-pressed=true]')?.setAttribute('aria-pressed','false')
- b.setAttribute('aria-pressed','true');selected=iso;onPick(iso)
- 
- }
- el.querySelector('.month').append(b)
- }
- }
- paint()
-}
-let choice='',draft={}
-
 function fields(day,manual=false){
  return `<label>Full name<input name="name" maxlength="120" required autocomplete="name" placeholder="First and last name"></label><div class="pair"><label>Event type<select required name="kind"><option value="">Select an event</option>${opts(site.types)}</select></label><label>Preferred date<input type="date" name="day" value="${day}" required min="${site.today}" ${manual?'':'readonly'}></label></div>
  <label>Venue or location<input name="place" required maxlength="200" placeholder="Venue name, town or city"></label>
@@ -728,104 +840,8 @@ function setupContact(form){
  function update(){let phone=form.elements.via.value==='Phone';form.querySelector('#contactLabel span').textContent=phone?'Phone number':'Facebook profile link or Messenger username';form.elements.contact.type=phone?'tel':'text'}
  form.querySelectorAll('[name=via]').forEach(b=>b.onchange=()=>{form.elements.contact.value='';update()});update()
 }
-function booking(d){
- const valid=date=>/^\d{4}-\d\d-\d\d$/.test(date)&&date>=site.today&&!site.busy.includes(date)&&Number.isFinite(Date.parse(date))&&new Date(date).toISOString().slice(0,10)===date
- choice=valid(d)?d:valid(choice)?choice:''
- shell('',`<section class="archive request">
- <div class="requestTitle"><h1>Request a date</h1><em>Maasin, Philippines</em></div>
- <div class="requestBody"><aside><img src="${embedded['photos/walk.jpg']}" alt="A couple holding hands during a garden prenup"><h2>A note from Arnel</h2>
- <p>If you’re planning a wedding, let me know where you’ll be getting ready and where the ceremony will take place. That helps me plan the day and put together a quote.</p>
- <a href="${msg}" class="quiet" target="_blank" rel="noopener">Prefer to chat on Messenger?</a></aside>
- <form id="requestForm"><div class="pair">
- <label>What’s the occasion?<select name="kind" required>${opts(site.types,draft.kind||'Wedding')}</select></label>
- <div><label for="pickDay">Preferred date</label>
- <input type="hidden" name="day" value="${choice}">
- <button type="button" id="pickDay" aria-haspopup="dialog"><span>${choice?fmt(choice):'Choose a date'}</span><svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M7 2v6m10-6v6M3 10h18"/></svg></button></div></div>
- <label>Venue or town<input required name="place" maxlength="200" placeholder="Where will it take place?"></label>
- <label>Your name<input required name="name" maxlength="120" autocomplete="name" placeholder="First and last name"></label>
- <fieldset><legend>How should I reach you?</legend><label><input type="radio" name="via" value="Messenger" checked> Messenger</label><label><input type="radio" name="via" value="Phone"> Phone</label></fieldset>
- <label id="reply"><input name="contact" required maxlength="240"></label>
- <label>Anything else? (optional)<textarea name="notes" rows="1" maxlength="1500" placeholder="Start time, locations or a photo you have in mind"></textarea></label>
- <p>I’ll use your details to reply with availability and pricing. Your inquiry is saved privately with Supabase. Your date is reserved only after we both confirm.</p>
- <p class="error" role="alert"></p>
- <button class="btn" type="submit">Send my inquiry <b>↗</b></button></form></div></section>`)
- const f=$('#requestForm'),dayButton=$('#pickDay'),submit=f.querySelector('[type=submit]'),error=f.querySelector('.error')
- for(const [k,v] of Object.entries(draft))if(k!=='day'&&f.elements.namedItem(k))f.elements.namedItem(k).value=v
- const save=()=>{draft=Object.fromEntries(new FormData(f))}
- function contact(){
- const phone=f.elements.via.value==='Phone',el=f.elements.contact
- el.placeholder=phone?'Mobile or landline number':'Facebook profile link or username'
- el.setAttribute('aria-label',el.placeholder);el.type=phone?'tel':'text'
- }
- contact();f.oninput=save
- f.querySelectorAll('[name=via]').forEach(b=>b.onchange=()=>{f.elements.contact.value='';contact();save()})
- dayButton.onclick=()=>{
- openPanel('<div class="datePop"><h2>Choose a date</h2><p>Philippine time</p><div class="calendar"></div></div>')
- calendar(modal.querySelector('.calendar'),choice,day=>{
- choice=day;f.elements.day.value=day;dayButton.querySelector('span').textContent=fmt(day)
- error.textContent='';save();modal.close();dayButton.focus({preventScroll:true});reveal(dayButton.querySelector('span'),0,4)
- })
- }
- f.onsubmit=async e=>{
- e.preventDefault()
- if(!valid(choice)){dayButton.click();return}
- if(submit.disabled)return
- const payload=Object.fromEntries(new FormData(f));submit.disabled=true
- try{
- const r=await api('request',payload);draft={};choice=''
- if(!f.isConnected){notify('Request #'+r.id+' received');return}
- history.replaceState(null,'','#received')
- await navigate(()=>{shell('',`<section class="wrap success"><small>Inquiry #${r.id}</small><h1>Thanks, ${esc(payload.name)}.</h1><p>I’ve received your request for ${fmt(payload.day)}. I’ll contact you by ${payload.via==='Phone'?'phone':'Messenger'} to discuss pricing. Your date isn’t reserved yet.</p><a class="quiet" href="#portfolio">Back to the portfolio</a></section>`);scrollTo(0,0)})
- }catch(err){
- error.textContent=err.message;submit.disabled=false
- if(err.status===409){site.busy.push(payload.day);choice='';f.elements.day.value='';dayButton.querySelector('span').textContent='Choose another date';dayButton.focus()}
- }
- }
-}
 
 
-function info(page){
- if(page==='about'){
- shell(page,`<section class="wrap bio"><figure><img src="${embedded['photos/details.jpg']}" alt="Marco and Queenie’s rings, flowers and wedding invitation"><figcaption>Marco &amp; Queenie, wedding details</figcaption></figure>
- <div><h1>I’m Arnel Solana.</h1><p>I’m a freelance photographer in Maasin, Philippines. Most of my work here is weddings, debuts and birthdays.</p>
- <p>You’ll also find a trail run, school celebrations and a house blessing. If you’re looking for a particular shoot, <a href="#portfolio">search the albums</a> by name.</p>
- <p>Planning a shoot? Send me the venue and date and we can talk about the photos you’d like to take home.</p>
- <a class="quiet" href="${msg}" target="_blank" rel="noopener">Message me on Facebook</a></div></section>`)
- return
- }
- const descriptions=['Getting ready, ceremony and reception','A couple’s session before the wedding','Pre-debut portraits or the celebration itself','First birthdays, family gatherings and milestones','Individual or family photographs','School programs, blessings and community events','Races, tournaments and team photos','Tell me what you have in mind']
- shell(page,`<section class="archive services"><div class="serviceTitle"><h1>What I photograph</h1><p>Choose your shoot to check dates. I’ll quote you based on the venue and hours of coverage.</p></div>
- <div class="offerings">${site.types.map((k,i)=>`<button class="service" data-kind="${k}"><span>${k}<sub>${descriptions[i]}</sub></span><b>→</b></button>`).join('')}</div></section>`)
- document.querySelectorAll('.service').forEach(b=>b.onclick=()=>{draft.kind=b.dataset.kind;location.hash='calendar'})
-}
-
-
-let revision=0
-async function render(){
- const v=++revision;modal.close();modal.replaceChildren()
- const [page='home',arg]=(location.hash.slice(1)||'home').split('/')
- try{
- const fresh=await api('site');if(v!==revision)return
- await navigate(async()=>{
- if(v!==revision)return
- site=fresh;keyHandler=null
- document.body.classList.toggle('admin',page==='admin')
- if(page==='admin')await admin(arg,()=>v===revision)
- else if(page==='portfolio')portfolio(arg)
- else if(page==='gallery')gallery(arg)
- else if(page==='calendar')booking()
- else if(page==='booking')booking(arg)
- else if(['services','about'].includes(page))info(page)
- else home()
- if(v!==revision)return
- scrollTo(0,page==='portfolio'?lastScroll:0)
- if(page!=='gallery')lastScroll=0
- })
- }catch(err){if(v!==revision)return;app.textContent='Could not load the page. '+err.message;console.error(err)}
-}
-window.onkeydown=e=>keyHandler?.(e)
-history.scrollRestoration='manual'
-window.onhashchange=render
 let data,section
 function show(html){
  openPanel(html)
@@ -840,14 +856,14 @@ function show(html){
  modal.oncancel=e=>{e.preventDefault();close()}
  modal.onclose=()=>{modal.oncancel=null;modal.onclose=null}
 }
-function login(){
+function login(){ data=null;
  app.innerHTML=`<section class="login">${logo}<form><small>Private admin</small><h2>Sign in</h2><label>Email<input type="email" name="email" required autocomplete="username"></label><label>Studio password<input type="password" name="password" required autocomplete="current-password"></label><p class="error"></p><button class="btn wide">Sign in ↗</button></form></section>`
  bind($('form'),'login')
 }
 function bind(f,action,change=x=>x){
  f.onsubmit=async e=>{e.preventDefault();const b=f.querySelector('[type=submit]')||f.querySelector('button:last-child');b.disabled=true
  try{await api(action,change(Object.fromEntries(new FormData(f))));await render();notify(action==='login'?'Signed in':'Saved')}
- catch(err){f.querySelector('.error').textContent=err.message;b.disabled=false}}
+ catch(err){const dest=f.isConnected?f:app.querySelector('.login form');if(dest)dest.querySelector('.error').textContent=err.message;b.disabled=false}}
 }
 function review(id){
  const r=data.requests.find(x=>x.id===id)
@@ -954,7 +970,7 @@ async function admin(tab='Overview',current=()=>true){
  const greeting=hour<12?'morning':hour<18?'afternoon':'evening'
  let content='',summary=''
  if(section==='Overview'){
- const stats=[[open.length,'Open requests','Requests'],[confirmed.filter(r=>r.day.startsWith(thisMonth)).length,'Bookings in '+fmt(site.today,{month:'long'}),'Bookings'],[due.length,'Balances due','Bookings']]
+ const stats=[[open.length,'Open requests','Requests'],[upcoming.length,'Upcoming shoots','Calendar'],[money(confirmed.filter(r=>r.day.startsWith(thisMonth)).reduce((n,r)=>n+r.paid,0)),'Paid on this month’s shoots','Bookings'],[money(due.reduce((n,r)=>n+r.quote-r.paid,0)),'Due','Bookings']]
  summary='<div class="totals">'+stats.map(([n,label,t])=>`<a href="#admin/${t}"><strong>${String(n).padStart(2,'0')}</strong>${label}</a>`).join('')+'</div>'
  const shoots=upcoming.slice(0,3).map(r=>`<button class="nextShoot" data-review="${r.id}"><time>${r.day.slice(-2)}<small>${fmt(r.day,{month:'short'})}</small></time><span>${esc(r.name)}<small>${r.kind} · ${esc(r.place)}</small></span>›</button>`).join('')
  const featured=['1415671517235437','1140723241396934','1448959703906618'].map(id=>site.galleries.find(g=>g.album===id)).filter(Boolean)
@@ -968,7 +984,7 @@ async function admin(tab='Overview',current=()=>true){
  if(section==='Calendar')content='<section class="sheet" id="planner"></section>'
  if(section==='Galleries')content=`<section class="collections"><div class="row"><input id="findGallery" type="search" aria-label="Search galleries" placeholder="Find an album or category" value="${esc(search)}"><button class="line" data-edit="0">+ New gallery</button></div><p id="matches" role="status"></p>${galleryCards(site.galleries)}</section>`
  if(section==='Settings')content='<section class="sheet"><h2>Studio settings</h2><p>Maasin, Philippines · Philippine time · Philippine pesos</p><p>One confirmed shoot reserves the whole day. Send quotes and updates directly to each client.</p><p>Bookings and portfolio changes are saved online. Reload the page to sign out on this device.</p><button class="line" id="signout">Sign out</button></section>'
- app.innerHTML=`<header class="studioHead">${logo.replace('#home','#admin/Overview')}<nav aria-label="Studio">${names.map(n=>`<a ${section===n?'aria-current="page"':''} href="#admin/${n}">${n}</a>`).join('')}</nav><div><a href="#home">View site ↗</a><button id="logout">Sign out</button></div></header>
+ app.innerHTML=`<header class="studioHead">${logo.replace('#home','#admin/Overview')}<nav aria-label="Studio">${names.map(n=>`<a ${section===n?'aria-current="page"':''} href="#admin/${n}">${n}${n==='Requests'&&open.length?' · '+open.length:''}</a>`).join('')}</nav><div><button id="theme">Change theme</button><a href="#home">View site ↗</a><button id="logout">Sign out</button></div></header>
  <main class="studio"><section class="welcome"><i>${fmt(site.today,{weekday:'long',year:'numeric',month:'long',day:'numeric'})}</i><div class="row"><h1>${section==='Overview'?'Good '+greeting+', Arnel.':section}</h1><button class="btn" id="add">+ Add booking</button></div>${summary}</section>${content}</main>`
  const nav=$('.studioHead nav'),active=nav.querySelector('[aria-current]')
  nav.scrollLeft=active.offsetLeft-nav.offsetLeft-(nav.clientWidth-active.offsetWidth)/2
@@ -995,5 +1011,225 @@ async function admin(tab='Overview',current=()=>true){
 }
 
 
+const $=s=>document.querySelector(s),app=$('#app'),modal=$('dialog'),esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;")
+const logo='<a class="logo" href="#home"><img alt="AS" src="'+images['/as.png']+'"><span>Arnel Solana<small>Photography</small></span></a>'
+
+let today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Manila'}).format(new Date()),site
+const busy=d=>site.busy.includes(d)
+function notify(t){$('#notice').textContent=t;setTimeout(()=>$('#notice').textContent='',2200)}
+function openPanel(html){modal.innerHTML='<button class="close" aria-label="Close">×</button>'+html;if(!modal.open)modal.showModal()}
+let timer,slide=0,paused=matchMedia('(prefers-reduced-motion:reduce)').matches,night=false,first=true,filter='All',query='',limit=15,step=0,form={},calMonth=today.slice(0,7)
+const pad=n=>String(n).padStart(2,'0'),motion=fn=>document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches?document.startViewTransition(fn):fn()
+const nav=(page)=>`<header class="bar ${page==='home'?'floating':''}"><a class="brand" href="#home"><img src="${images['/as.png']}" alt="Arnel Solana home"></a><nav>${['Home','Portfolio','About','Services'].map(n=>`<a class="${page===n.toLowerCase()?'on':''}" href="#${n.toLowerCase()}">${n}</a>`).join('')}</nav><a class="outline" href="#book">Request a date <span>↗</span></a><button id="menu" aria-label="Menu" aria-expanded="false">☰</button></header>`
+const end=`<section class="call padded"><span class="micro">Maasin · Southern Leyte</span><h2>When’s your <i>big day?</i></h2><a class="fill" href="#book">Request a date ↗</a></section>`
+const footer=`<footer class="foot"><a href="#home"><img src="${images['/as.png']}" alt="Home"></a><span>© Arnel Solana Photography</span><a href="https://www.facebook.com/profile.php?id=100063778054484" target="_blank" rel="noopener">Facebook ↗</a><a href="https://m.me/100063778054484" target="_blank" rel="noopener">Messenger ↗</a><a href="#portfolio">Portfolio</a><a href="#about">About Arnel</a><a href="#book">Inquire ↗</a></footer>`
+const tile=(g,i)=>{
+ const cover=g.id===2&&g.photos[0]===images['/photos/garden.jpg']&&g.photos.includes(images['/photos/walk.jpg'])?images['/photos/walk.jpg']:g.photos[0]
+ return `<a href="#album/${g.id}" class="tile ${g.large?"large":"print"} ${i%4===1?'tall':''}"><figure><img loading="lazy" src="${cover}" alt="${esc(g.title)}"></figure><h3>${esc(g.title)}</h3><span class="micro">${esc(g.category)}</span></a>`
+}
+const intro=`<section class="padded story"><img src="${images['/photos/reflection.jpg']}" alt="A couple reflected in the water"><div><span class="micro">Behind the camera</span><h2>I’m <i>Arnel.</i></h2><p>I’m a freelance photographer in Maasin, Southern Leyte. I photograph weddings, debuts and family celebrations, with the occasional trail run in between.</p><p>Tell me where you’ll be getting ready, who’s coming and what you want to remember. I’ll help you plan the coverage.</p><a class="under" href="#services">Explore sessions ↗</a></div></section>`
+const scenes=['walk','hills','reflection']
+function home(){
+ return `<section class="hero"><div class="stage">${scenes.map((s,i)=>`<img class="scene ${s} ${i===slide?'current':''}" src="${images['/photos/'+s+'.jpg']}" alt="Hillside prenup, photograph ${i+1}">`).join('')}</div>
+ <div class="heroCopy"><span class="micro">Photography &nbsp; / &nbsp; Maasin, Philippines</span><h1>Arnel <i>Solana</i></h1><a class="under" href="#portfolio">Explore the portfolio <span>↗</span></a></div>
+ <div class="rail"><a href="#album/2"><em>A hillside prenup</em></a><div class="switch"><button id="pause" aria-label="Pause or play slideshow">${paused?'▶':'Ⅱ'}</button><span id="position">${pad(slide+1)}</span><div class="meter"><span style="width:${(slide+1)*100/scenes.length}%"></span></div>${pad(scenes.length)}<button id="prev" aria-label="Previous photo">←</button><button id="next" aria-label="Next photo">→</button></div></div></section>
+ <section class="paper padded"><div class="between"><div><span class="micro">From the archive</span><h2>Selected <i>stories</i></h2></div><a class="under" href="#portfolio">All albums ↗</a></div><div class="triplet">${[...new Set([[46,2,69].map(n=>site.galleries.find(g=>g.id===n)),site.galleries].flat().filter(Boolean))].slice(0,3).map(tile).join('')}</div></section>${intro+end}`
+}
+function swipe(el,fn){
+ let x,y
+ el.ontouchstart=e=>{x=e.touches[0].clientX;y=e.touches[0].clientY}
+ el.ontouchend=e=>{const dx=e.changedTouches[0].clientX-x;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(e.changedTouches[0].clientY-y))fn(dx<0?1:-1)}
+}
+function hero(){
+ function go(d){
+ slide=(slide+d+scenes.length)%scenes.length
+ document.querySelectorAll('.scene').forEach((el,i)=>el.classList.toggle('current',i===slide))
+ $('#position').textContent=pad(slide+1);$('.meter span').style.width=(slide+1)*100/scenes.length+'%'
+ }
+ function run(){clearInterval(timer);if(!paused)timer=setInterval(()=>go(1),8500)}
+ const move=d=>{go(d);run()}
+ $('#prev').onclick=()=>move(-1);$('#next').onclick=()=>move(1)
+ $('#pause').onclick=e=>{paused=!paused;e.target.textContent=paused?'▶':'Ⅱ';run()}
+ swipe($('.hero'),move);run()
+}
+function portfolio(){
+ return `<section class="paper padded"><div class="between"><div class="title"><span class="micro">Arnel Solana · Archive</span><h1>Portfolio</h1></div><input id="find" type="search" placeholder="Search by name or event" aria-label="Search" value="${esc(query)}"></div><div class="tags">${['All',...new Set(site.galleries.map(g=>g.category))].map(t=>`<button data-tag="${esc(t)}">${esc(t)}</button>`).join('')}</div><div id="grid" class="wall"></div><button id="more" class="under">More albums ↓</button></section>${end}`
+}
+function paint(){
+ const list=site.galleries.filter(g=>(filter==='All'||g.category===filter)&&(g.title+' '+g.category).toLowerCase().includes(query.trim().toLowerCase()))
+ $('#grid').innerHTML=list.slice(0,limit).map(tile).join('')
+ $('#more').hidden=limit>=list.length
+ document.querySelectorAll('[data-tag]').forEach(b=>{b.classList.toggle('on',b.dataset.tag===filter);b.onclick=()=>motion(()=>{filter=b.dataset.tag;limit=15;paint()})})
+ $('#find').oninput=e=>{query=e.target.value;limit=15;paint()}
+ $('#more').onclick=()=>{limit+=15;paint()}
+}
+function album(g){
+ if(!g)return '<section class="padded"><a href="#portfolio">Back to portfolio</a></section>'
+ return `<section class="padded"><div class="between"><a class="under" href="#portfolio">← All albums</a><span class="micro">${esc(g.category)}</span></div><h1>${esc(g.title)}</h1><div class="film ${g.large?"large":""}">${g.photos.map((src,i)=>`<button data-pic="${i}"><img src="${src}" alt="View photograph ${i+1}"></button>`).join('')}</div>${g.album?`<br><a class="under" target="_blank" rel="noopener" href="https://www.facebook.com/media/set/?set=a.${g.album}&type=3">Full album on Facebook ↗</a>`:''}</section>${end}`
+}
+function viewer(g,index){
+ const count=g.photos.length
+ modal.innerHTML=`<div class="between"><em>${esc(g.title)}</em><button id="x">Close ×</button></div><img alt="Enlarged photograph"><div class="between"><span id="num"></span><div class="arrows">${count>1?'<button aria-label="Previous">←</button><button aria-label="Next">→</button>':''}</div></div>`
+ const move=d=>{index=(index+d+count)%count;let img=modal.querySelector('img');img.src=g.photos[index];$('#num').textContent=pad(index+1)+' / '+pad(count);if(!matchMedia('(prefers-reduced-motion:reduce)').matches)img.animate([{opacity:.35},{opacity:1}],{duration:340})}
+ modal.querySelectorAll('.arrows button').forEach((b,i)=>b.onclick=()=>move(i?1:-1))
+ modal.onkeydown=e=>{if(e.key==='ArrowRight')move(1);if(e.key==='ArrowLeft')move(-1)}
+ $('#x').onclick=()=>modal.close();swipe(modal,move);move(0);modal.showModal()
+}
+function services(){
+ const descriptions=['Getting ready, ceremony and reception','A portrait session for the two of you','Pre-debut portraits and the big night','Family gatherings and milestones','Individual or family photographs','School programs and community events','Race day and team photographs','Tell me what you have in mind']
+ return `<section class="padded"><div class="between"><h1>Sessions</h1><p>Choose a session and a preferred date. I’ll quote you based on the venue and hours of coverage.</p></div><div class="offers">${site.types.map((s,i)=>`<button data-kind="${s}"><span class="micro">${pad(i+1)}</span><h3>${s}</h3><p>${descriptions[i]}</p><b>↗</b></button>`).join('')}</div></section>`
+}
+function dateGrid(){
+ const start=new Date(calMonth+'-01T12:00:00'),days=new Date(start.getFullYear(),start.getMonth()+1,0).getDate()
+ return `<div class="between"><h3>${fmt(calMonth+'-01',{month:'long',year:'numeric'})}</h3><div class="arrows"><button type="button" aria-label="Previous month" data-month="-1" ${calMonth===today.slice(0,7)?'disabled':''}>←</button><button type="button" aria-label="Next month" data-month="1">→</button></div></div>
+ <div class="days">${'Mon Tue Wed Thu Fri Sat Sun'.split(' ').map(d=>'<span>'+d+'</span>').join('')}${'<i></i>'.repeat((start.getDay()+6)%7)}${Array.from({length:days},(_,i)=>{
+ const day=calMonth+'-'+pad(i+1)
+ return `<button type="button" data-date="${day}" aria-label="${fmt(day)}" class="${day===form.day?'picked':''}" ${day<today||busy(day)?'disabled':''}>${i+1}</button>`}).join('')}</div><p id="chosen">${form.day?'Preferred date · '+fmt(form.day):'Crossed-out dates are unavailable.'}</p>`
+}
+function booking(){
+ const input=(name,label,value='',max=120)=>`<label>${label}<input required name="${name}" maxlength="${max}" value="${esc(form[name]??value)}" autocomplete="off"></label>`
+ const body=[
+ `<label>Occasion<select name="kind">${opts(site.types,form.kind)}</select></label>${input('place','Venue or town','',200)}<label>Anything else? (optional)<textarea rows="2" name="notes" maxlength="1500" placeholder="Start time, ceremony or reception details">${esc(form.notes)}</textarea></label>`,
+ dateGrid(),
+ `${input('name','Your name','')}<label>Reply via<select name="via">${opts(['Messenger','Phone'],form.via)}</select></label>${input('contact','Messenger username or phone','',240)}<div class="review"><span class="micro">Your inquiry</span><h3>${esc(form.kind)} · ${form.day?fmt(form.day):''}</h3><p>${esc(form.place)}\n${esc(form.notes)}</p></div>`,
+ `<p>Thanks, ${esc(receipt?.name)}. I’ve received inquiry #${esc(receipt?.id)} for ${receipt?fmt(receipt.day):""}. I’ll contact you to discuss pricing. Your date is reserved once we both confirm.</p><br><a class="under" href="#home">Back home</a>`
+ ]
+ return `<section class="book"><aside><img src="${images['/photos/walk.jpg']}" alt="A couple in a sunlit garden"><span class="micro">Arnel Solana Photography</span><h2>Request a date</h2><p>I’ll check the schedule and send you a personal quote. Your date is reserved once we both confirm.</p></aside><div class="paper"><div class="steps">${['01 Event','02 Date','03 Contact'].map((s,i)=>`<span class="${i<=step?'active':''}">${s}</span>`).join('')}</div><h2>${['What’s the occasion?','Pick a date','How can I reach you?','Inquiry received'][step]}</h2><br>${step<3?'<p>Your inquiry is stored privately in Supabase so I can reply about availability and pricing.</p>':""}<br><form id="inquiry">${body[step]}<p role="alert"></p>${step<3?`<div class="between">${step?'<button class="back" type="button">← Back</button>':'<span></span>'}<button class="fill" id="advance" ${step===1&&!form.day?'disabled':''}>${step===2?'Send inquiry':'Continue'} →</button></div>`:''}</form></div></section>`
+}
+async function draw(top,page,id,current){
+ clearInterval(timer);modal.close();modal.onkeydown=null;modal.ontouchend=null;modal.ontouchstart=null
+ const studio=page==='admin'
+ $('#studioSkin').media=studio?'all':'not all'
+ document.body.className=studio?'admin'+(night?' night':''):'v2'
+
+
+ if(studio){
+ if(!session){login();first=false;scrollTo(0,0);return}
+ await admin(id,current)
+ if(!current()||!$('#theme'))return
+ $('#theme').textContent=night?'Light mode':'Dark mode'
+ $('#theme').onclick=()=>motion(()=>{night=!night;document.body.classList.toggle('night',night);$('#theme').textContent=night?'Light mode':'Dark mode'})
+ if(['Requests','Bookings'].includes(section)){
+ $('.sheet').insertAdjacentHTML('afterbegin','<input type="search" id="clientSearch" placeholder="Search client, event or date" aria-label="Find client">')
+ $('#clientSearch').oninput=e=>app.querySelectorAll('.client').forEach(b=>b.hidden=!b.textContent.toLowerCase().includes(e.target.value.toLowerCase()))
+ }
+ }else{
+ if(page!=='book'&&step===3){step=0;form={};receipt=null}
+ const g=site.galleries.find(g=>g.id===+id)
+ const content=page==='portfolio'?portfolio():page==='album'?album(g):page==='about'?intro+end:page==='services'?services():page==='book'?booking():home()
+ app.innerHTML=nav(page)+'<main>'+content+'</main>'+footer+(first&&page==='home'?'<div class="start"><img src="'+images['/as.png']+'" alt=""></div>':'')
+ $('#menu').onclick=e=>{const on=$('nav').classList.toggle('open');e.target.setAttribute('aria-expanded',on);e.target.textContent=on?'×':'☰'}
+ $('nav').onclick=()=>$('nav').classList.remove('open')
+ if($('.hero'))hero()
+ if($('#grid'))paint()
+ if($('#inquiry'))setupBook()
+ app.querySelectorAll('[data-pic]').forEach(b=>b.onclick=()=>viewer(g,+b.dataset.pic))
+ app.querySelectorAll('[data-kind]').forEach(b=>b.onclick=()=>{step=0;form.kind=b.dataset.kind;location.hash='book'})
+ }
+ if(top)scrollTo(0,page==="book"&&step>0&&innerWidth<760?$(".book aside").offsetHeight:0)
+ first=false
+}
+
+let saving=false,revision=0,receipt=null
+function setupBook(){
+ const f=$('#inquiry'),save=()=>Object.assign(form,Object.fromEntries(new FormData(f)))
+ const contact=f.elements.contact
+ if(contact){
+  const update=()=>{const phone=f.elements.via.value==='Phone';contact.type=phone?'tel':'text';contact.placeholder=phone?'Mobile or landline':'Facebook profile link or username'}
+  f.elements.via.onchange=()=>{contact.value='';update();save()}
+  update()
+ }
+ f.oninput=save
+ if($('.back'))$('.back').onclick=()=>{if(saving)return;save();step--;render()}
+ f.onsubmit=async e=>{
+  e.preventDefault()
+  if(saving||step===3)return
+  save()
+  const error=f.querySelector('[role=alert]')
+  error.textContent=''
+  if(!form.place?.trim()){error.textContent='Enter the venue or town.';return}
+  if(step===0){
+   const button=$('#advance')
+   button.disabled=true
+   try{
+    const fresh=await api('site')
+    if(!f.isConnected)return
+    site=fresh;today=site.today
+    if(calMonth<today.slice(0,7))calMonth=today.slice(0,7)
+    if(form.day&&(form.day<today||busy(form.day)))delete form.day
+   }catch(err){error.textContent=err.message;button.disabled=false;return}
+  }
+  if(step===1&&(!form.day||busy(form.day)))return
+  if(step===2){
+   if(!form.name?.trim()||!form.contact?.trim()){error.textContent='Enter your name and contact details.';return}
+   if(form.via==='Phone'&&form.contact.replace(/\D/g,'').length<7){error.textContent='Enter a valid phone number.';return}
+   saving=true
+   for(const el of f.elements)el.disabled=true
+   $('#advance').textContent='Sending…'
+   const details={...form}
+   try{
+    const result=await api('request',details)
+    if(!result?.id)throw Error('No confirmation received. Please check with Arnel before sending again.')
+    receipt={id:result.id,name:details.name,day:details.day,kind:details.kind}
+    form={};step=0
+    if(!f.isConnected){notify('Inquiry #'+result.id+' received.');return}
+    step=3
+   }catch(err){
+    if(err.status===409){
+     site.busy.push(details.day);delete form.day;step=1
+     if(f.isConnected){render();notify(err.message)}
+    }else{
+     error.textContent=err.message
+     for(const el of f.elements)el.disabled=false
+     if(f.isConnected)$('#advance').textContent='Send inquiry →'
+    }
+    return
+   }finally{saving=false}
+  }else step++
+  render()
+ }
+ f.querySelectorAll('[data-month]').forEach(b=>b.onclick=()=>{
+  const d=new Date(calMonth+'-01T12:00:00');d.setMonth(d.getMonth()+Number(b.dataset.month))
+  calMonth=d.getFullYear()+'-'+pad(d.getMonth()+1);render(false)
+ })
+ f.querySelectorAll('[data-date]').forEach(b=>b.onclick=()=>{
+  form.day=b.dataset.date;f.querySelector('.picked')?.classList.remove('picked');b.classList.add('picked');$('#advance').disabled=false;$('#chosen').textContent='Preferred date · '+fmt(form.day)
+ })
+}
+const route=()=>{let [page,id]=(location.hash.slice(1)||'home').split('/')
+ return [{calendar:'book',booking:'book',gallery:'album'}[page]||page,id]}
+let change,loadedAt=0
+async function render(top=true){
+ const v=++revision,[page,id]=route(),current=()=>v===revision
+ clearInterval(timer)
+ modal.close();modal.replaceChildren()
+ try{
+  const studio=page==='admin'
+  let fresh=site
+  // Reuse the catalog while browsing. Always check availability on step two.
+  if((studio&&session)||(!studio&&(!site||page!=='book'&&Date.now()-loadedAt>60000))){
+   fresh=await api('site')
+   loadedAt=Date.now()
+  }
+  if(!current())return
+  site=fresh
+  if(site?.today){today=site.today;if(calMonth<today.slice(0,7))calMonth=today.slice(0,7)}
+  if(page==='book'&&id&&step===0&&site.types.includes(decodeURIComponent(id)))form.kind=decodeURIComponent(id)
+  const update=async()=>{if(current())await draw(top,page,id,current)}
+  change?.skipTransition()
+  if(!first&&!document.hidden&&document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+   change=document.startViewTransition(update);change.ready.catch(()=>{});await change.updateCallbackDone
+  }else await update()
+ }catch(err){
+  if(!current())return
+  app.innerHTML='<main style="padding:10vw"><h2>Unable to load this page</h2><p></p><button type="button" class="under">Try again</button> · <a href="#home">Home</a> · <a href="https://m.me/100063778054484">Messenger</a></main>'
+  app.querySelector('p').textContent=err.message
+  app.querySelector('button').onclick=()=>render()
+ }
+}
+window.onhashchange=()=>render()
+window.onscroll=()=>$('.floating')?.classList.toggle('solid',scrollY>30)
+window.addEventListener('pageshow',e=>{if(e.persisted&&location.hash.startsWith('#admin'))render()})
 render()
+
 </script></body></html>
